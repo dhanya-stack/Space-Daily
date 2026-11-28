@@ -4,8 +4,8 @@
       "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
       "date": "Sat, 28 Nov 2026 05:05:00 +0000",
-      "description": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP […]",
-      "category": "Discovery",
+      "description": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV c",
+      "category": "NASA update",
       "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
     },
     {
@@ -28,7 +28,7 @@
       "title": "APOD: 2026 November 27 – The Moon Watchers",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
       "date": "Fri, 27 Nov 2026 05:05:00 +0000",
-      "description": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers […]",
+      "description": "On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase. Known to some as a Beaver Moon, November's Full Moon was also near perigee, the closest point in its elliptical orbit arou",
       "category": "Discovery",
       "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
     },
@@ -44,8 +44,8 @@
       "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
       "date": "Thu, 26 Nov 2026 05:05:00 +0000",
-      "description": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in […]",
-      "category": "Discovery",
+      "description": "Beauty is in the eye of the beholder. And there is much to behold in today's featured image. The Milky Way shines bright in the sky of Brazil, over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park. We can see different parts of the Milky Way as it apparently rotates in the sky every night and throughout the year. This composite imag",
+      "category": "NASA update",
       "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
     },
     {
@@ -260,12 +260,12 @@
   "apod": {
     "date": "2026-11-28",
     "title": "Apollo 17 VIP Site Anaglyph",
-    "explanation": " Explanation:  Get out your red/blue glasses and check out this stereo scene from  Taurus-Littrow  valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's  Lunar Rover  in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able  to watch  the  Lunar Module's  ascent stage liftoff via the rover's TV camera, this  parking place  was also known as the VIP Site.  Fifty years ago , in December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans  orbited overhead . The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt  are still  the last  to walk  ( or drive )  on the Moon .   Tomorrow's picture:  dark cloud",
+    "explanation": " Explanation:  Get out your red/blue glasses and check out this stereo scene from  Taurus-Littrow  valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's  Lunar Rover  in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able  to watch  the  Lunar Module's  ascent stage liftoff via the rover's TV camera, this  parking place  was also known as the VIP Site.  In December of 1972 , Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans  orbited overhead . The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt  are still  the last  to walk  ( or drive )  on the Moon .   Tomorrow's picture:  dark cloud",
     "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=2015&h=2172&fit=clip",
     "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
     "credit": " Gene Cernan ,  Apollo 17 ,  NASA ; Anaglyph by  Erik van Meijgaarden ",
     "alt": "Lunar rover on the Moon.",
     "media_type": "image"
   },
-  "updated": "2026-11-28T09:46:21.017296+00:00"
+  "updated": "2026-11-28T15:18:01.775717+00:00"
 }

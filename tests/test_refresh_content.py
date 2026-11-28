@@ -44,6 +44,29 @@ class RefreshContentTests(unittest.TestCase):
         result = refresh_content.retain_last_valid_images(fresh, previous)
         self.assertEqual(previous[0]["image"], result[0]["image"])
 
+    def test_summary_strips_apod_navigation_boilerplate(self):
+        noisy = (
+            "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search "
+            "Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! "
+            "Each day a different image or photograph of our fascinating universe is featured, along with "
+            "a brief explanation written by a professional astronomer. Apollo 17 VIP […]"
+        )
+        self.assertEqual("Astronomy Picture of the Day featured by NASA.", refresh_content.summary(noisy))
+        with_body = noisy.replace("Apollo 17 VIP […]", "Get out your red/blue glasses and inspect Taurus-Littrow.")
+        self.assertEqual("Get out your red/blue glasses and inspect Taurus-Littrow.", refresh_content.summary(with_body))
+
+    def test_metadata_parser_extracts_apod_explanation_paragraph(self):
+        html_doc = (
+            '<html><head><meta property="og:image" content="https://assets.science.nasa.gov/content/dam/test.jpg"></head>'
+            "<body><p>Today's APOD Archive</p><p><strong>Explanation:</strong> Detailed stereo lunar view.</p></body></html>"
+        )
+        with patch("refresh_content.get", return_value=html_doc.encode()), patch(
+            "refresh_content.valid_image_url", return_value="https://assets.science.nasa.gov/content/dam/test.jpg"
+        ):
+            image, desc = refresh_content.article_metadata("https://science.nasa.gov/image-article/apod-2026-november-28-test/")
+        self.assertEqual("https://assets.science.nasa.gov/content/dam/test.jpg", image)
+        self.assertEqual("Detailed stereo lunar view.", desc)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -69,6 +69,14 @@ class UiContractTests(unittest.TestCase):
         self.assertNotIn("discoveryFallbacks", self.app)
         self.assertIn(".lesson-visual img.is-ready { opacity: 1; }", self.css)
 
+    def test_kit_select_and_recommendations_and_quiz_reset_are_present(self):
+        self.assertIn(".kit-form-wrap .formkit-select", self.css)
+        self.assertIn(".kit-form-wrap .formkit-powered-by-convertkit", self.css)
+        self.assertNotIn('data-uid="9f56f1dce6"', self.css)
+        self.assertIn("setText('quizFeedback','')", self.app)
+        self.assertIn("renderRecommendations()", self.app)
+        self.assertIn("syncExplanationToggle", self.app)
+
 
 if __name__ == "__main__":
     unittest.main()

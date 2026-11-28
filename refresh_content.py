@@ -65,14 +65,48 @@ class MetadataParser(HTMLParser):
         super().__init__()
         self.images=[]
         self.description=''
+        self.paragraphs=[]
+        self._in_p=False
+        self._ignored_depth=0
+        self._p_parts=[]
 
     def handle_starttag(self, tag, attrs):
+        tag=tag.lower()
+        if tag in ('script','style'):
+            self._ignored_depth+=1
+            return
+        if tag=='p' and not self._ignored_depth:
+            self._in_p=True
+            self._p_parts=[]
+            return
         if tag != 'meta': return
         values={key.lower():value for key,value in attrs if value}
         if values.get('property','').lower() in ('og:image','og:image:secure_url') or values.get('name','').lower() == 'twitter:image':
             self.images.append(values.get('content',''))
         if not self.description and (values.get('property','').lower() == 'og:description' or values.get('name','').lower() == 'description'):
             self.description=values.get('content','')
+
+    def handle_endtag(self, tag):
+        tag=tag.lower()
+        if tag in ('script','style') and self._ignored_depth:
+            self._ignored_depth-=1
+            return
+        if tag=='p' and self._in_p:
+            self._in_p=False
+            text=re.sub(r'\s+',' ',''.join(self._p_parts)).strip()
+            if text: self.paragraphs.append(text)
+            self._p_parts=[]
+
+    def handle_data(self, data):
+        if self._in_p and not self._ignored_depth:
+            self._p_parts.append(data)
+
+def extract_apod_explanation(paragraphs):
+    for paragraph in paragraphs:
+        match=re.match(r'^Explanation\s*:\s*(.+)$',paragraph,flags=re.IGNORECASE)
+        if match:
+            return match.group(1).strip()
+    return ''
 
 def article_metadata(link):
     """Use only official NASA article metadata for previews and summaries."""
@@ -81,13 +115,21 @@ def article_metadata(link):
     try:
         parser=MetadataParser()
         parser.feed(get(link,timeout=10).decode('utf-8',errors='replace'))
-        return next((checked for image in parser.images if (checked:=valid_image_url(image))),None), parser.description
+        description=extract_apod_explanation(parser.paragraphs) if '/apod-' in link.lower() else ''
+        return next((checked for image in parser.images if (checked:=valid_image_url(image))),None), (description or parser.description)
     except Exception:
         return None, ''
+
+APOD_BOILERPLATE_RE=re.compile(r'^APOD\s+Science\s+APOD\b.*?written by a professional astronomer\.\s*',flags=re.IGNORECASE)
 
 def summary(text):
     text=html.unescape(re.sub('<[^>]+>',' ',text or ''))
     text=re.sub(r'\s+',' ',text).strip()
+    cleaned=APOD_BOILERPLATE_RE.sub('',text).strip()
+    if cleaned!=text:
+        if not cleaned or (cleaned.endswith('[…]') and len(cleaned)<45):
+            return 'Astronomy Picture of the Day featured by NASA.'
+        text=cleaned
     return text[:360]
 
 def category(title, description):
