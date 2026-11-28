@@ -824,6 +824,1896 @@
           "credit": "NASA/JPL-Caltech"
         }
       ]
+    },
+    {
+      "id": "iss-orbit-speed",
+      "date": "2026-11-23",
+      "title": "Why doesn’t the International Space Station fall to Earth?",
+      "summary": "The station moves sideways at roughly 28,000 kilometers per hour, so Earth curves away beneath it as gravity pulls it inward.",
+      "detail": "An orbit is a continuous free-fall around a planet rather than a region with zero gravity.",
+      "source": "https://www.nasa.gov/international-space-station/",
+      "sourceLabel": "NASA: International Space Station",
+      "image": "https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/200623_ISS_1/",
+      "credit": "JSC",
+      "imageAssetId": "200623_ISS_1",
+      "fallbackImages": [
+        {
+          "imageAssetId": "9905998",
+          "image": "https://images-assets.nasa.gov/image/9905998/9905998~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/9905998/",
+          "credit": "MSFC"
+        }
+      ],
+      "question": "What keeps the ISS in orbit instead of dropping straight down?",
+      "answers": [
+        "High forward speed combined with gravity",
+        "Magnetic repulsion from Earth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spacewalk-airlock",
+      "date": "2026-11-24",
+      "title": "How do astronauts step outside a spacecraft?",
+      "summary": "Astronauts enter an airlock, seal the inner hatch, and slowly lower the pressure before opening the outer hatch into space.",
+      "detail": "Airlocks allow crew members to exit for repairs while keeping cabin air safely inside the station.",
+      "source": "https://www.nasa.gov/humans-in-space/",
+      "sourceLabel": "NASA: Humans in Space",
+      "image": "https://images-assets.nasa.gov/image/iss054e022823/iss054e022823~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/iss054e022823/",
+      "credit": "JSC",
+      "imageAssetId": "iss054e022823",
+      "fallbackImages": [
+        {
+          "imageAssetId": "jsc2018e078340",
+          "image": "https://images-assets.nasa.gov/image/jsc2018e078340/jsc2018e078340~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/jsc2018e078340/",
+          "credit": "KSC"
+        }
+      ],
+      "question": "Why does a spacecraft use an airlock for spacewalks?",
+      "answers": [
+        "To depressurize a small chamber without venting the whole station",
+        "To cool down the spacesuit before reentry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "webb-infrared",
+      "date": "2026-11-25",
+      "title": "Why does the James Webb Space Telescope observe in infrared light?",
+      "summary": "Infrared wavelengths pass through thick cosmic dust clouds and reveal ancient galaxies whose light has been stretched by cosmic expansion.",
+      "detail": "Observing in infrared complements visible-light telescopes like Hubble by uncovering hidden star nurseries and cool worlds.",
+      "source": "https://science.nasa.gov/mission/webb/",
+      "sourceLabel": "NASA: James Webb Space Telescope",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000357/GSFC_20171208_Archive_e000357~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000357/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e000357",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e000354",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000354/GSFC_20171208_Archive_e000354~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000354/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "What is a major advantage of infrared observations in space?",
+      "answers": [
+        "Seeing through dust and detecting stretched light from distant galaxies",
+        "Heating up nearby asteroids"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "webb-gold-mirrors",
+      "date": "2026-11-26",
+      "title": "Why are Webb’s mirrors coated in gold?",
+      "summary": "A microscopically thin layer of gold reflects infrared light far more efficiently than silver or aluminum.",
+      "detail": "Webb’s 18 hexagonal mirror segments are made of lightweight beryllium coated in gold and unfold like origami in space.",
+      "source": "https://science.nasa.gov/mission/webb/",
+      "sourceLabel": "NASA: James Webb Space Telescope",
+      "image": "https://images-assets.nasa.gov/image/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o/",
+      "credit": "GSFC",
+      "imageAssetId": "by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA11195",
+          "image": "https://images-assets.nasa.gov/image/PIA11195/PIA11195~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA11195/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Why is gold used on the James Webb Space Telescope mirrors?",
+      "answers": [
+        "It reflects infrared light very efficiently",
+        "It makes the mirrors heavier"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hubble-servicing",
+      "date": "2026-11-27",
+      "title": "How was the Hubble Space Telescope upgraded in orbit?",
+      "summary": "Five Space Shuttle servicing missions brought astronauts to Hubble to install new cameras, fix its optics, and replace aging hardware.",
+      "detail": "Those upgrades turned Hubble into a much more powerful observatory decades after its 1990 launch.",
+      "source": "https://science.nasa.gov/mission/hubble/",
+      "sourceLabel": "NASA: Hubble Space Telescope",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002151/GSFC_20171208_Archive_e002151~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002151/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e002151",
+      "fallbackImages": [
+        {
+          "imageAssetId": "9700431",
+          "image": "https://images-assets.nasa.gov/image/9700431/9700431~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/9700431/",
+          "credit": "MSFC"
+        }
+      ],
+      "question": "How did engineers extend Hubble’s capabilities after launch?",
+      "answers": [
+        "Astronauts serviced and upgraded it during Space Shuttle missions",
+        "It landed on Earth for repairs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "voyager-interstellar",
+      "date": "2026-11-28",
+      "title": "How far have the Voyager spacecraft traveled?",
+      "summary": "Both Voyager 1 and Voyager 2 have crossed the heliopause, entering interstellar space far beyond all eight planets.",
+      "detail": "More than 20 billion kilometers from Earth, Voyager’s faint radio signals still take nearly a full day to reach antennas here.",
+      "source": "https://science.nasa.gov/mission/voyager/",
+      "sourceLabel": "NASA: Voyager Mission",
+      "image": "https://images-assets.nasa.gov/image/PIA17462/PIA17462~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA17462/",
+      "credit": "NASA/JPL-Caltech",
+      "imageAssetId": "PIA17462",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA22915",
+          "image": "https://images-assets.nasa.gov/image/PIA22915/PIA22915~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA22915/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Where are Voyager 1 and Voyager 2 operating today?",
+      "answers": [
+        "In interstellar space beyond the Sun’s main bubble",
+        "In orbit around Jupiter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mars-rover-wheels",
+      "date": "2026-11-29",
+      "title": "Why do Mars rovers drive slowly across rocky terrain?",
+      "summary": "Radio commands take minutes to travel between Earth and Mars, so rovers cannot be driven with a live joystick.",
+      "detail": "Instead, teams send planned routes ahead of time and rovers use onboard cameras to avoid hazards automatically.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/PIA22103/PIA22103~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA22103/",
+      "credit": "NASA/JPL-Caltech",
+      "imageAssetId": "PIA22103",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA18405",
+          "image": "https://images-assets.nasa.gov/image/PIA18405/PIA18405~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA18405/",
+          "credit": "NASA"
+        }
+      ],
+      "question": "Why can’t engineers steer a Mars rover in real time like a remote-control car?",
+      "answers": [
+        "Radio signals take minutes each way between Earth and Mars",
+        "Mars has no gravity for tires"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "artemis-lunar-orbit",
+      "date": "2026-11-30",
+      "title": "Why is NASA returning astronauts toward the Moon with Artemis?",
+      "summary": "Artemis missions test deep-space spacecraft, life support, and lunar science while building experience for eventual human missions to Mars.",
+      "detail": "Studying the Moon’s south pole also helps researchers understand water ice trapped in permanently shadowed craters.",
+      "source": "https://www.nasa.gov/missions/artemis/",
+      "sourceLabel": "NASA: Artemis",
+      "image": "https://images-assets.nasa.gov/image/GRC-2023-C-10425/GRC-2023-C-10425~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GRC-2023-C-10425/",
+      "credit": "GRC",
+      "imageAssetId": "GRC-2023-C-10425",
+      "fallbackImages": [
+        {
+          "imageAssetId": "AS12-48-7133",
+          "image": "https://images-assets.nasa.gov/image/AS12-48-7133/AS12-48-7133~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/AS12-48-7133/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "How do Artemis lunar missions support future Mars exploration?",
+      "answers": [
+        "By testing deep-space systems and crew operations near the Moon",
+        "By turning the Moon into a gas giant"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mercury-day-year",
+      "date": "2026-12-01",
+      "title": "Why is a solar day on Mercury longer than its year?",
+      "summary": "Mercury orbits the Sun in just 88 Earth days while spinning very slowly, rotating three times for every two orbits.",
+      "detail": "Because of that 3:2 spin-orbit resonance, one sunrise-to-sunrise cycle on Mercury lasts 176 Earth days.",
+      "source": "https://science.nasa.gov/mercury/facts/",
+      "sourceLabel": "NASA: Mercury facts",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001918/GSFC_20171208_Archive_e001918~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001918/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e001918",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA13477",
+          "image": "https://images-assets.nasa.gov/image/PIA13477/PIA13477~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA13477/",
+          "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington"
+        }
+      ],
+      "question": "Why does a solar day on Mercury last two Mercurian years?",
+      "answers": [
+        "Slow rotation combined with a fast 88-day orbit",
+        "Mercury stops spinning in winter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mercury-scarps",
+      "date": "2026-12-02",
+      "title": "Why does Mercury have towering surface cliffs?",
+      "summary": "As Mercury’s massive iron core cooled over billions of years, the planet shrank slightly and its crust buckled into long cliffs called scarps.",
+      "detail": "Some of Mercury’s lobate scarps stretch hundreds of kilometers across craters and plains.",
+      "source": "https://science.nasa.gov/mercury/facts/",
+      "sourceLabel": "NASA: Mercury facts",
+      "image": "https://images-assets.nasa.gov/image/PIA14803/PIA14803~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA14803/",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "imageAssetId": "PIA14803",
+      "fallbackImages": [
+        {
+          "imageAssetId": "as13-60-8659",
+          "image": "https://images-assets.nasa.gov/image/as13-60-8659/as13-60-8659~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/as13-60-8659/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "What formed the long cliff ridges across Mercury’s crust?",
+      "answers": [
+        "The planet’s crust buckled as its interior cooled and shrank",
+        "Ancient ocean tides"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "venus-greenhouse",
+      "date": "2026-12-03",
+      "title": "Why is Venus hotter than Mercury?",
+      "summary": "Even though Mercury is closer to the Sun, Venus has a thick carbon dioxide atmosphere that traps outgoing heat like a blanket.",
+      "detail": "This runaway greenhouse effect keeps Venus’s surface hot enough to melt lead day and night.",
+      "source": "https://science.nasa.gov/venus/facts/",
+      "sourceLabel": "NASA: Venus facts",
+      "image": "https://images-assets.nasa.gov/image/PIA13001/PIA13001~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA13001/",
+      "credit": "NASA/JPL-Caltech/ESA",
+      "imageAssetId": "PIA13001",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA01544",
+          "image": "https://images-assets.nasa.gov/image/PIA01544/PIA01544~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA01544/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What makes Venus the hottest planet in our Solar System?",
+      "answers": [
+        "A dense carbon dioxide atmosphere trapping heat",
+        "Closer proximity to the Sun than Mercury"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "venus-spin",
+      "date": "2026-12-04",
+      "title": "Which way does the Sun rise on Venus?",
+      "summary": "On Venus, the Sun rises in the west and sets in the east because the planet spins backward compared with most planets.",
+      "detail": "Astronomers call this backward spin retrograde rotation, and one rotation takes 243 Earth days.",
+      "source": "https://science.nasa.gov/venus/facts/",
+      "sourceLabel": "NASA: Venus facts",
+      "image": "https://images-assets.nasa.gov/image/PIA10123/PIA10123~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA10123/",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "imageAssetId": "PIA10123",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA00223",
+          "image": "https://images-assets.nasa.gov/image/PIA00223/PIA00223~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA00223/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "Why does the Sun rise in the west on Venus?",
+      "answers": [
+        "Venus rotates backward (retrograde) relative to most planets",
+        "Venus orbits backward around the Sun"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mars-red-color",
+      "date": "2026-12-05",
+      "title": "Why does Mars look rusty red?",
+      "summary": "Iron-rich minerals in Martian rocks and fine dust reacted with oxygen long ago, coating the surface in iron oxide—essentially rust.",
+      "detail": "Global dust storms can lift that fine rusty dust high into the thin Martian sky.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/PIA04413/PIA04413~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA04413/",
+      "credit": "NASA/JPL/Cornell University",
+      "imageAssetId": "PIA04413",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA07081",
+          "image": "https://images-assets.nasa.gov/image/PIA07081/PIA07081~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA07081/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What gives Mars its reddish color?",
+      "answers": [
+        "Iron oxide (rust) in surface rocks and dust",
+        "Red volcanic oceans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mars-frost-poles",
+      "date": "2026-12-06",
+      "title": "Does Mars have ice at its poles?",
+      "summary": "Mars has permanent polar caps of water ice topped by seasonal layers of frozen carbon dioxide, also known as dry ice.",
+      "detail": "In winter, carbon dioxide freezes out of the thin Martian atmosphere onto the poles and sublimates back in spring.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/PIA07108/PIA07108~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA07108/",
+      "credit": "NASA/JPL/Cornell",
+      "imageAssetId": "PIA07108",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA04825",
+          "image": "https://images-assets.nasa.gov/image/PIA04825/PIA04825~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA04825/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What kinds of ice are found at the Martian poles?",
+      "answers": [
+        "Water ice and frozen carbon dioxide (dry ice)",
+        "Liquid methane icebergs"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jupiter-great-red-spot",
+      "date": "2026-12-07",
+      "title": "What is Jupiter’s Great Red Spot?",
+      "summary": "It is a giant high-pressure storm larger than Earth that has raged in Jupiter’s southern hemisphere for centuries.",
+      "detail": "Without a solid surface below to create friction and weaken it, huge storms on gas giants can persist for generations.",
+      "source": "https://science.nasa.gov/jupiter/facts/",
+      "sourceLabel": "NASA: Jupiter facts",
+      "image": "https://images-assets.nasa.gov/image/PIA01370/PIA01370~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA01370/",
+      "credit": "NASA/JPL",
+      "imageAssetId": "PIA01370",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA01527",
+          "image": "https://images-assets.nasa.gov/image/PIA01527/PIA01527~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA01527/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What is Jupiter’s Great Red Spot?",
+      "answers": [
+        "A long-lived giant storm in Jupiter’s atmosphere",
+        "A giant impact crater on solid rock"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jupiter-aurora",
+      "date": "2026-12-08",
+      "title": "Does Jupiter have auroras like Earth?",
+      "summary": "Yes—powerful magnetic fields funnel charged particles into Jupiter’s poles, creating intense, continuous ultraviolet auroras.",
+      "detail": "Unlike Earth’s auroras, which flare mainly with solar storms, Jupiter’s volcanic moon Io also feeds charged particles into the magnetosphere.",
+      "source": "https://science.nasa.gov/jupiter/facts/",
+      "sourceLabel": "NASA: Jupiter facts",
+      "image": "https://images-assets.nasa.gov/image/PIA01602/PIA01602~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA01602/",
+      "credit": "NASA/JPL-Caltech",
+      "imageAssetId": "PIA01602",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA01601",
+          "image": "https://images-assets.nasa.gov/image/PIA01601/PIA01601~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA01601/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "What drives Jupiter’s bright polar auroras?",
+      "answers": [
+        "Charged particles guided by Jupiter’s huge magnetic field",
+        "Sunlight reflecting off liquid oceans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "io-volcanoes",
+      "date": "2026-12-09",
+      "title": "Why is Jupiter’s moon Io the most volcanically active world?",
+      "summary": "Gravity from Jupiter and neighboring moons Europa and Ganymede constantly stretches and squeezes Io, heating its interior.",
+      "detail": "This tidal heating melts rock inside Io and fuels hundreds of active volcanoes and towering sulfur plumes.",
+      "source": "https://science.nasa.gov/jupiter/facts/",
+      "sourceLabel": "NASA: Jupiter facts",
+      "image": "https://images-assets.nasa.gov/image/PIA01267/PIA01267~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA01267/",
+      "credit": "JPL/NASA/STScI",
+      "imageAssetId": "PIA01267",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA22599",
+          "image": "https://images-assets.nasa.gov/image/PIA22599/PIA22599~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA22599/",
+          "credit": "NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM"
+        }
+      ],
+      "question": "What heats Io’s interior enough to power constant eruptions?",
+      "answers": [
+        "Tidal squeezing from Jupiter and nearby moons",
+        "Thick greenhouse clouds"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "europa-ocean",
+      "date": "2026-12-10",
+      "title": "Why do scientists study Jupiter’s moon Europa for ocean habitats?",
+      "summary": "Strong evidence points to a vast salty ocean hidden beneath Europa’s fractured, bright water-ice crust.",
+      "detail": "Tidal flexing may keep that subsurface ocean liquid and warm enough to drive seafloor chemistry.",
+      "source": "https://science.nasa.gov/jupiter/facts/",
+      "sourceLabel": "NASA: Jupiter facts",
+      "image": "https://images-assets.nasa.gov/image/PIA25694/PIA25694~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA25694/",
+      "credit": "Image data: NASA/JPL-Caltech/SwRI/MSSS Image processing: Brian Swift CC BY 3.0",
+      "imageAssetId": "PIA25694",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA24024",
+          "image": "https://images-assets.nasa.gov/image/PIA24024/PIA24024~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA24024/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Where is Europa’s liquid ocean located?",
+      "answers": [
+        "Beneath its outer shell of water ice",
+        "Suspended in thick steam clouds"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "saturn-rings-ice",
+      "date": "2026-12-11",
+      "title": "What are Saturn’s rings made of?",
+      "summary": "Saturn’s rings consist of billions of chunks of water ice and rocky dust ranging from tiny grains to house-sized boulders.",
+      "detail": "Even though the ring system spans hundreds of thousands of kilometers across, it is often only tens of meters thick.",
+      "source": "https://science.nasa.gov/saturn/facts/",
+      "sourceLabel": "NASA: Saturn facts",
+      "image": "https://images-assets.nasa.gov/image/PIA01966/PIA01966~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA01966/",
+      "credit": "NASA/JPL",
+      "imageAssetId": "PIA01966",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA02241",
+          "image": "https://images-assets.nasa.gov/image/PIA02241/PIA02241~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA02241/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What makes up most of Saturn’s bright rings?",
+      "answers": [
+        "Billions of ice and rock particles orbiting Saturn",
+        "Solid sheets of frozen metal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "saturn-ring-shadows",
+      "date": "2026-12-12",
+      "title": "Why do Saturn’s rings appear to change tilt from Earth?",
+      "summary": "Saturn’s spin axis is tilted by about 27 degrees, so as Saturn orbits the Sun we view its rings from shifting angles.",
+      "detail": "Roughly every 15 years the rings appear nearly edge-on from Earth and seem almost to vanish.",
+      "source": "https://science.nasa.gov/saturn/facts/",
+      "sourceLabel": "NASA: Saturn facts",
+      "image": "https://images-assets.nasa.gov/image/PIA01275/PIA01275~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA01275/",
+      "credit": "NASA/JPL/STScI",
+      "imageAssetId": "PIA01275",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA06415",
+          "image": "https://images-assets.nasa.gov/image/PIA06415/PIA06415~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA06415/",
+          "credit": "Credit for image on the left: NASA/JPL</br>  Credit for image on the right: NASA/JPL/Space Science Institute"
+        }
+      ],
+      "question": "Why do Saturn’s rings sometimes look nearly edge-on from Earth?",
+      "answers": [
+        "Saturn’s axial tilt changes our viewing angle along its orbit",
+        "The rings physically flip upside down every year"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "titan-atmosphere",
+      "date": "2026-12-13",
+      "title": "Why is Saturn’s moon Titan unique among moons?",
+      "summary": "Titan has a dense nitrogen-rich atmosphere with methane haze and liquid hydrocarbon rivers, lakes, and seas on its frigid surface.",
+      "detail": "It is the only moon in the Solar System known to have a thick atmosphere and surface liquid lakes.",
+      "source": "https://science.nasa.gov/mission/cassini/",
+      "sourceLabel": "NASA: Cassini at Saturn",
+      "image": "https://images-assets.nasa.gov/image/PIA11508/PIA11508~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA11508/",
+      "credit": "NASA/JPL/Space Science Institute",
+      "imageAssetId": "PIA11508",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA06606",
+          "image": "https://images-assets.nasa.gov/image/PIA06606/PIA06606~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA06606/",
+          "credit": "NASA/JPL/Space Science Institute"
+        }
+      ],
+      "question": "What fills Titan’s lakes and rivers?",
+      "answers": [
+        "Liquid hydrocarbons such as methane and ethane",
+        "Molten iron"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "enceladus-plumes",
+      "date": "2026-12-14",
+      "title": "What shoots out of Saturn’s moon Enceladus?",
+      "summary": "Geysers near Enceladus’s south pole spray plumes of water vapor, ice grains, and organic molecules into space.",
+      "detail": "Cassini flew directly through the plumes and confirmed they come from a global liquid ocean beneath the ice.",
+      "source": "https://science.nasa.gov/mission/cassini/",
+      "sourceLabel": "NASA: Cassini at Saturn",
+      "image": "https://images-assets.nasa.gov/image/PIA10551/PIA10551~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA10551/",
+      "credit": "NASA/JPL/Space Science Institute",
+      "imageAssetId": "PIA10551",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA08206",
+          "image": "https://images-assets.nasa.gov/image/PIA08206/PIA08206~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA08206/",
+          "credit": "NASA/JPL/Space Science Institute"
+        }
+      ],
+      "question": "What feeds the icy geysers erupting from Enceladus?",
+      "answers": [
+        "A global ocean beneath its icy crust",
+        "Melting comets crashing daily"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "uranus-tilt",
+      "date": "2026-12-15",
+      "title": "Why does Uranus appear to roll on its side?",
+      "summary": "Uranus is tilted by nearly 98 degrees relative to its orbit, likely from a giant collision early in the Solar System’s history.",
+      "detail": "As a result, each pole experiences roughly 42 years of continuous sunlight followed by 42 years of darkness.",
+      "source": "https://science.nasa.gov/uranus/facts/",
+      "sourceLabel": "NASA: Uranus facts",
+      "image": "https://images-assets.nasa.gov/image/stsci-h-p1906a-f-1028x543/stsci-h-p1906a-f-1028x543~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/stsci-h-p1906a-f-1028x543/",
+      "credit": "Space Telescope Science Institute Office of Public Outreach",
+      "imageAssetId": "stsci-h-p1906a-f-1028x543",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA03153",
+          "image": "https://images-assets.nasa.gov/image/PIA03153/PIA03153~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA03153/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What causes Uranus’s extreme seasonal cycles?",
+      "answers": [
+        "Its nearly 98-degree sideways axial tilt",
+        "A wildly elliptical orbit inside Mars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "neptune-winds",
+      "date": "2026-12-16",
+      "title": "Why is Neptune so windy despite being far from the Sun?",
+      "summary": "Neptune radiates more heat from its interior than it receives from distant sunlight, helping power supersonic winds.",
+      "detail": "Winds in Neptune’s dark blue methane clouds can exceed 2,000 kilometers per hour.",
+      "source": "https://science.nasa.gov/neptune/facts/",
+      "sourceLabel": "NASA: Neptune facts",
+      "image": "https://images-assets.nasa.gov/image/stsci-h-p1906c-f-514x514.a/stsci-h-p1906c-f-514x514.a~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/stsci-h-p1906c-f-514x514.a/",
+      "credit": "GSFC",
+      "imageAssetId": "stsci-h-p1906c-f-514x514.a",
+      "fallbackImages": [
+        {
+          "imageAssetId": "stsci-h-p1906d-f-514x514.a",
+          "image": "https://images-assets.nasa.gov/image/stsci-h-p1906d-f-514x514.a/stsci-h-p1906d-f-514x514.a~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/stsci-h-p1906d-f-514x514.a/",
+          "credit": "Space Telescope Science Institute Office"
+        }
+      ],
+      "question": "What helps drive Neptune’s extreme atmospheric winds?",
+      "answers": [
+        "Heat escaping from Neptune’s deep interior",
+        "Strong heating from nearby Venus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pluto-nitrogen-glaciers",
+      "date": "2026-12-17",
+      "title": "What covers Pluto’s bright heart-shaped plain?",
+      "summary": "A vast basin named Sputnik Planitia is filled with glaciers of solid nitrogen and carbon-monoxide ice that slowly churn like a lava lamp.",
+      "detail": "Because this ice slowly resurfaces the basin, Sputnik Planitia has remarkably few impact craters.",
+      "source": "https://science.nasa.gov/dwarf-planets/pluto/",
+      "sourceLabel": "NASA: Pluto",
+      "image": "https://images-assets.nasa.gov/image/PIA19686/PIA19686~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA19686/",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "imageAssetId": "PIA19686",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA19931",
+          "image": "https://images-assets.nasa.gov/image/PIA19931/PIA19931~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA19931/",
+          "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute"
+        }
+      ],
+      "question": "What are the glaciers in Pluto’s Sputnik Planitia made of?",
+      "answers": [
+        "Frozen nitrogen and other volatile ices",
+        "Liquid saltwater"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pluto-haze",
+      "date": "2026-12-18",
+      "title": "Does Pluto have an atmosphere?",
+      "summary": "Yes—Pluto has a thin, chilly atmosphere mostly of nitrogen gas with multiple delicate layers of blue photochemical haze.",
+      "detail": "New Horizons photographed sunlight scattering through those haze layers as it looked back at Pluto’s silhouette.",
+      "source": "https://science.nasa.gov/dwarf-planets/pluto/",
+      "sourceLabel": "NASA: Pluto",
+      "image": "https://images-assets.nasa.gov/image/PIA19880/PIA19880~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA19880/",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "imageAssetId": "PIA19880",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA19689",
+          "image": "https://images-assets.nasa.gov/image/PIA19689/PIA19689~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA19689/",
+          "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute"
+        }
+      ],
+      "question": "What creates the blue ring seen around Pluto in twilight views?",
+      "answers": [
+        "Sunlight scattering through thin atmospheric haze layers",
+        "Ocean reflections on Pluto"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "asteroid-shapes",
+      "date": "2026-12-19",
+      "title": "Why aren’t most asteroids round like planets?",
+      "summary": "Most asteroids are too small for their own gravity to overcome the strength of solid rock and pull them into spheres.",
+      "detail": "Only the largest bodies, such as dwarf planet Ceres, have enough mass to become nearly spherical.",
+      "source": "https://science.nasa.gov/asteroids-comets-meteors/",
+      "sourceLabel": "NASA: Asteroids, Comets & Meteors",
+      "image": "https://images-assets.nasa.gov/image/PIA19379/PIA19379~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA19379/",
+      "credit": "NASA",
+      "imageAssetId": "PIA19379",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA23195",
+          "image": "https://images-assets.nasa.gov/image/PIA23195/PIA23195~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA23195/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Why do smaller asteroids have irregular potato-like shapes?",
+      "answers": [
+        "Their gravity is too weak to pull solid rock into a sphere",
+        "They are carved by winds in deep space"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "comet-rosetta",
+      "date": "2026-12-20",
+      "title": "How do spacecraft study a comet up close?",
+      "summary": "Missions such as Rosetta match speed with a comet, orbit alongside its icy nucleus, and measure gas and dust as it nears the Sun.",
+      "detail": "Following a comet over months lets scientists watch jets switch on as sunlight warms buried ices.",
+      "source": "https://science.nasa.gov/asteroids-comets-meteors/",
+      "sourceLabel": "NASA: Asteroids, Comets & Meteors",
+      "image": "https://images-assets.nasa.gov/image/PIA17666/PIA17666~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA17666/",
+      "credit": "ESA/ATG Medialab",
+      "imageAssetId": "PIA17666",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA18826",
+          "image": "https://images-assets.nasa.gov/image/PIA18826/PIA18826~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA18826/",
+          "credit": "Copyright: ESA/Rosetta/Philae/CIVA"
+        }
+      ],
+      "question": "Why do missions fly alongside a comet as it approaches the Sun?",
+      "answers": [
+        "To watch sunlight warm its ices and release gas and dust",
+        "To push the comet into Mars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "solar-eclipse-alignment",
+      "date": "2026-12-21",
+      "title": "Why does the Moon look the same size as the Sun during an eclipse?",
+      "summary": "Although the Sun is about 400 times wider than the Moon, it is also roughly 400 times farther away from Earth.",
+      "detail": "That geometric coincidence lets the Moon cover the Sun’s bright disk and reveal its outer corona during totality.",
+      "source": "https://science.nasa.gov/eclipses/",
+      "sourceLabel": "NASA: Eclipses",
+      "image": "https://images-assets.nasa.gov/image/MAF_20240408_NOLAeclipse05/MAF_20240408_NOLAeclipse05~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/MAF_20240408_NOLAeclipse05/",
+      "credit": "MSFC",
+      "imageAssetId": "MAF_20240408_NOLAeclipse05",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GRC-2023-C-10990",
+          "image": "https://images-assets.nasa.gov/image/GRC-2023-C-10990/GRC-2023-C-10990~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GRC-2023-C-10990/",
+          "credit": "GRC"
+        }
+      ],
+      "question": "Why can the much smaller Moon cover the Sun during a total solar eclipse?",
+      "answers": [
+        "The Sun is roughly 400 times wider and 400 times farther away",
+        "The Moon swells during eclipses"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "solar-flares",
+      "date": "2026-12-22",
+      "title": "What causes a solar flare?",
+      "summary": "Tangled magnetic field lines near sunspots can snap and reconnect, releasing intense bursts of radiation across space.",
+      "detail": "Strong flares can disturb radio communications on Earth’s sunlit side just eight minutes later.",
+      "source": "https://science.nasa.gov/sun/facts/",
+      "sourceLabel": "NASA: Sun facts",
+      "image": "https://images-assets.nasa.gov/image/PIA21958/PIA21958~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA21958/",
+      "credit": "NASA/GSFC/Solar Dynamics Observatory",
+      "imageAssetId": "PIA21958",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA21949",
+          "image": "https://images-assets.nasa.gov/image/PIA21949/PIA21949~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA21949/",
+          "credit": "NASA/GSFC/Solar Dynamics Observatory"
+        }
+      ],
+      "question": "What stores and releases the energy in a solar flare?",
+      "answers": [
+        "Twisted magnetic fields in the Sun’s atmosphere",
+        "Solid rocks burning on the Sun"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "solar-corona",
+      "date": "2026-12-23",
+      "title": "Which layer of the Sun is hotter: its surface or its corona?",
+      "summary": "Surprisingly, the Sun’s tenuous outer corona reaches millions of degrees, far hotter than its ~5,500 °C visible surface.",
+      "detail": "Missions like Parker Solar Probe fly close to the Sun to measure how magnetic waves and nanoflares heat the corona.",
+      "source": "https://science.nasa.gov/sun/facts/",
+      "sourceLabel": "NASA: Sun facts",
+      "image": "https://images-assets.nasa.gov/image/as11-42-6179/as11-42-6179~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/as11-42-6179/",
+      "credit": "JSC",
+      "imageAssetId": "as11-42-6179",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA22259",
+          "image": "https://images-assets.nasa.gov/image/PIA22259/PIA22259~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA22259/",
+          "credit": "NASA/GSFC/Solar Dynamics Observatory"
+        }
+      ],
+      "question": "How does the Sun’s outer corona compare in temperature to its visible surface?",
+      "answers": [
+        "The corona is much hotter than the visible surface",
+        "The corona is below freezing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "star-clusters",
+      "date": "2026-12-24",
+      "title": "Why do stars often form in clusters?",
+      "summary": "Giant clouds of cold gas and dust break into many dense clumps as they collapse, birthing hundreds or thousands of stars together.",
+      "detail": "Because cluster stars share a similar birth time and distance, astronomers use them to test how stars age.",
+      "source": "https://science.nasa.gov/universe/stars/",
+      "sourceLabel": "NASA: Stars",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000191/GSFC_20171208_Archive_e000191~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000191/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e000191",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e001789",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001789/GSFC_20171208_Archive_e001789~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001789/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "Why are star clusters valuable for studying how stars evolve?",
+      "answers": [
+        "Their stars formed together at roughly the same time",
+        "Every star in a cluster has the exact same mass"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "orion-nebula-nursery",
+      "date": "2026-12-25",
+      "title": "What happens inside the Orion Nebula?",
+      "summary": "Visible even as a faint smudge in Orion’s sword, this giant gas cloud is actively forming thousands of young stars and protoplanetary disks.",
+      "detail": "Infrared telescopes pierce the glowing dust to see newborn stars still wrapped in cocoons of material.",
+      "source": "https://science.nasa.gov/universe/stars/",
+      "sourceLabel": "NASA: Stars",
+      "image": "https://images-assets.nasa.gov/image/PIA04227/PIA04227~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA04227/",
+      "credit": "NASA and the Hubble Heritage Team STScI/AURA",
+      "imageAssetId": "PIA04227",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA25434",
+          "image": "https://images-assets.nasa.gov/image/PIA25434/PIA25434~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA25434/",
+          "credit": "ESA/NASA/JPL-Caltech"
+        }
+      ],
+      "question": "What is actively happening inside the Orion Nebula?",
+      "answers": [
+        "New stars and planetary disks are forming from gas and dust",
+        "Planets are orbiting empty space with no stars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "carina-cosmic-cliffs",
+      "date": "2026-12-26",
+      "title": "How do massive young stars sculpt nebulae?",
+      "summary": "Fierce ultraviolet light and stellar winds from massive newborn stars blow away surrounding gas, carving towering ridges and pillars.",
+      "detail": "Denser knots of dust resist the erosion longer, forming the dramatic edges seen in the Carina Nebula.",
+      "source": "https://science.nasa.gov/universe/stars/",
+      "sourceLabel": "NASA: Stars",
+      "image": "https://images-assets.nasa.gov/image/carina_nebula/carina_nebula~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/carina_nebula/",
+      "credit": "STScI (Webb)",
+      "imageAssetId": "carina_nebula",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e002152",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002152/GSFC_20171208_Archive_e002152~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002152/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "What shapes the towering gas cliffs inside star-forming nebulae?",
+      "answers": [
+        "Ultraviolet radiation and winds from massive young stars",
+        "Tidal pulls from Earth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "supernova-elements",
+      "date": "2026-12-27",
+      "title": "Where do heavy elements like iron and calcium come from?",
+      "summary": "Nuclear fusion inside massive stars builds heavier elements, and supernova explosions scatter them into space to enrich future planets.",
+      "detail": "Much of the iron in Earth’s core and calcium in our bones was forged inside ancient stars long before the Sun formed.",
+      "source": "https://science.nasa.gov/universe/stars/",
+      "sourceLabel": "NASA: Stars",
+      "image": "https://images-assets.nasa.gov/image/PIA06909/PIA06909~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA06909/",
+      "credit": "NASA/ESA/Johns Hopkins University",
+      "imageAssetId": "PIA06909",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA06907",
+          "image": "https://images-assets.nasa.gov/image/PIA06907/PIA06907~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA06907/",
+          "credit": "NASA/ESA/Johns Hopkins University"
+        }
+      ],
+      "question": "How do heavy elements forged inside massive stars reach new solar systems?",
+      "answers": [
+        "Supernova explosions disperse them into interstellar clouds",
+        "Comets carry them from the Sun’s core"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spiral-galaxies",
+      "date": "2026-12-28",
+      "title": "Why do spiral galaxies have bright blue arms?",
+      "summary": "Compression waves along spiral arms trigger bursts of new star formation, lighting the arms with short-lived hot blue stars.",
+      "detail": "Older, cooler yellowish stars remain spread more smoothly through the galaxy’s central bulge and disk.",
+      "source": "https://science.nasa.gov/universe/galaxies/",
+      "sourceLabel": "NASA: Galaxies",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000687/GSFC_20171208_Archive_e000687~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000687/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e000687",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e002154",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002154/GSFC_20171208_Archive_e002154~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002154/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "Why do spiral arms shine brightly in blue light?",
+      "answers": [
+        "They contain many hot, young stars recently formed there",
+        "They are covered in blue ice"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "galaxy-clusters-lensing",
+      "date": "2026-12-29",
+      "title": "How can a galaxy cluster act like a cosmic magnifying glass?",
+      "summary": "The immense gravity of a galaxy cluster warps nearby spacetime, bending and magnifying light from far more distant galaxies behind it.",
+      "detail": "Astronomers use this effect, called gravitational lensing, to spot faint galaxies from the early universe.",
+      "source": "https://science.nasa.gov/universe/galaxies/",
+      "sourceLabel": "NASA: Galaxies",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002174/GSFC_20171208_Archive_e002174~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002174/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e002174",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e001983",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001983/GSFC_20171208_Archive_e001983~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001983/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "What causes gravitational lensing around massive galaxy clusters?",
+      "answers": [
+        "Cluster gravity bending light from background galaxies",
+        "Giant glass mirrors floating in space"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "milky-way-dust",
+      "date": "2026-12-30",
+      "title": "Why does the Milky Way look split by dark bands across the sky?",
+      "summary": "Dense lanes of cold interstellar dust inside our galaxy’s disk absorb visible starlight, creating dark silhouettes against bright star fields.",
+      "detail": "Infrared cameras can peer straight through those dust lanes to reveal stars behind them.",
+      "source": "https://science.nasa.gov/universe/galaxies/",
+      "sourceLabel": "NASA: Galaxies",
+      "image": "https://images-assets.nasa.gov/image/PIA18913/PIA18913~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA18913/",
+      "credit": "ESA/NASA/JPL-Caltech",
+      "imageAssetId": "PIA18913",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA10750",
+          "image": "https://images-assets.nasa.gov/image/PIA10750/PIA10750~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA10750/",
+          "credit": "NASA/JPL-Caltech/Univ. of Wisconsin"
+        }
+      ],
+      "question": "What causes the dark lanes along the glowing band of the Milky Way?",
+      "answers": [
+        "Interstellar dust clouds blocking visible light",
+        "Empty regions with zero stars anywhere"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "exoplanet-transit",
+      "date": "2026-12-31",
+      "title": "How do telescopes like TESS spot distant exoplanets?",
+      "summary": "When an exoplanet passes directly in front of its star from our viewpoint, the star’s brightness dips slightly on a repeating schedule.",
+      "detail": "Measuring the depth and timing of those transits reveals the planet’s size and orbital period.",
+      "source": "https://science.nasa.gov/exoplanets/",
+      "sourceLabel": "NASA: Exoplanets",
+      "image": "https://images-assets.nasa.gov/image/NHQ201803280021/NHQ201803280021~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/NHQ201803280021/",
+      "credit": "HQ",
+      "imageAssetId": "NHQ201803280021",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA20070",
+          "image": "https://images-assets.nasa.gov/image/PIA20070/PIA20070~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA20070/",
+          "credit": "NASA/Ames/JPL-Caltech"
+        }
+      ],
+      "question": "What does the transit method look for when hunting exoplanets?",
+      "answers": [
+        "A tiny, repeating dip in a star’s brightness",
+        "A planet landing on the telescope mirror"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "earth-thin-atmosphere",
+      "date": "2027-01-01",
+      "title": "How thick is Earth’s breathable atmosphere compared to the planet?",
+      "summary": "Seen from orbit, the atmosphere is a thin blue ribbon along Earth’s horizon—most weather and breathable air sit within the lowest ~12 kilometers.",
+      "detail": "Compared to Earth’s 12,700-kilometer width, that protective blanket is thinner than the skin on an apple.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/iss074e0089803/iss074e0089803~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/iss074e0089803/",
+      "credit": "JSC",
+      "imageAssetId": "iss074e0089803",
+      "fallbackImages": [
+        {
+          "imageAssetId": "iss045e013851",
+          "image": "https://images-assets.nasa.gov/image/iss045e013851/iss045e013851~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/iss045e013851/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "How does Earth’s atmosphere appear from the Space Station?",
+      "answers": [
+        "As a remarkably thin blue band along the curved horizon",
+        "Wider than the Moon’s orbit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "earth-orbital-sunrise",
+      "date": "2027-01-02",
+      "title": "Why do astronauts see 16 sunrises every day on the ISS?",
+      "summary": "Because the International Space Station circles Earth roughly once every 90 minutes, crews cross between day and night 16 times every 24 hours.",
+      "detail": "Each orbital sunrise paints a sharp progression of colors across the thin limb of Earth’s atmosphere.",
+      "source": "https://www.nasa.gov/international-space-station/",
+      "sourceLabel": "NASA: International Space Station",
+      "image": "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/iss071e439624/",
+      "credit": "JSC",
+      "imageAssetId": "iss071e439624",
+      "fallbackImages": [
+        {
+          "imageAssetId": "iss043e003041",
+          "image": "https://images-assets.nasa.gov/image/iss043e003041/iss043e003041~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/iss043e003041/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why does the ISS experience 16 sunrises and sunsets per Earth day?",
+      "answers": [
+        "It completes an orbit around Earth about every 90 minutes",
+        "Earth spins 16 times faster at high altitude"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "noctilucent-clouds",
+      "date": "2027-01-03",
+      "title": "What are night-shining noctilucent clouds?",
+      "summary": "They are Earth’s highest clouds, made of tiny ice crystals around 80 kilometers up that still catch sunlight after the ground below is dark.",
+      "detail": "Astronauts and high-latitude observers often see them glowing electric blue in summer twilight.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/iss071e364425/iss071e364425~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/iss071e364425/",
+      "credit": "JSC",
+      "imageAssetId": "iss071e364425",
+      "fallbackImages": [
+        {
+          "imageAssetId": "sts075-722-013",
+          "image": "https://images-assets.nasa.gov/image/sts075-722-013/sts075-722-013~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/sts075-722-013/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why can noctilucent clouds glow against a dark twilight sky?",
+      "answers": [
+        "They sit high enough (~80 km) to catch sunlight after sunset",
+        "They burn with internal lightning"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hurricanes-from-orbit",
+      "date": "2027-01-04",
+      "title": "Why do satellites track hurricanes from space?",
+      "summary": "Earth-observing satellites monitor storm tracks, cloud-top temperatures, and ocean heat across vast waters far from weather stations.",
+      "detail": "Those continuous measurements help forecasters improve warnings before storms reach coastlines.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000204/GSFC_20171208_Archive_e000204~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000204/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e000204",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA23422",
+          "image": "https://images-assets.nasa.gov/image/PIA23422/PIA23422~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA23422/",
+          "credit": "NASA-JPL/Caltech"
+        }
+      ],
+      "question": "What can satellites measure about hurricanes over the open ocean?",
+      "answers": [
+        "Storm structure, path, and cloud-top temperatures",
+        "Underground fault lines"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "earth-internal-waves",
+      "date": "2027-01-05",
+      "title": "Can satellites spot underwater ocean waves from orbit?",
+      "summary": "Yes—huge waves traveling along boundaries between warm and cold ocean layers subtly alter surface roughness, showing up in sunglint photos.",
+      "detail": "Internal waves help mix ocean heat and nutrients across continental shelves.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/S44-79-077/S44-79-077~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/S44-79-077/",
+      "credit": "JSC",
+      "imageAssetId": "S44-79-077",
+      "fallbackImages": [
+        {
+          "imageAssetId": "s04-41-1206",
+          "image": "https://images-assets.nasa.gov/image/s04-41-1206/s04-41-1206~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/s04-41-1206/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "How can astronauts photograph underwater internal waves from space?",
+      "answers": [
+        "By seeing subtle surface ripple patterns in reflected sunlight",
+        "By shining lasers to the seafloor"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "earth-volcano-radar",
+      "date": "2027-01-06",
+      "title": "How does space radar monitor volcanoes through clouds?",
+      "summary": "Radar instruments send microwave pulses that pass straight through clouds and darkness to measure tiny shifts in ground height.",
+      "detail": "Tracking how a volcano swells or sinks helps scientists study magma movement underground.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/PIA01758/PIA01758~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA01758/",
+      "credit": "NASA/JPL",
+      "imageAssetId": "PIA01758",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA01766",
+          "image": "https://images-assets.nasa.gov/image/PIA01766/PIA01766~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA01766/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "Why is spaceborne radar useful for watching active volcanoes?",
+      "answers": [
+        "Microwaves see through clouds and measure surface motion",
+        "It cools lava flows from orbit"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "earth-glaciers-sea-level",
+      "date": "2027-01-07",
+      "title": "Why do NASA satellites measure shrinking glaciers?",
+      "summary": "Unlike floating sea ice, glaciers sit on land—so when they melt and flow into the ocean, they add new water and raise global sea level.",
+      "detail": "Repeating satellite elevation and gravity measurements track how fast ice sheets and mountain glaciers are changing.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001481/GSFC_20171208_Archive_e001481~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001481/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e001481",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e001874",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001874/GSFC_20171208_Archive_e001874~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001874/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "Why does melting land ice raise global sea level while melting floating sea ice barely changes it?",
+      "answers": [
+        "Land glaciers add new water that was previously stored on land",
+        "Ocean water freezes faster underneath"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "earth-river-deltas",
+      "date": "2027-01-08",
+      "title": "What do orbital photos of river deltas show over time?",
+      "summary": "Space imagery captures how rivers carry sediment to the coast, reshaping channels, wetlands, and barrier islands across decades.",
+      "detail": "Comparing decades of astronaut and satellite photos reveals both natural flooding and human land-use changes.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/s07-03-058/s07-03-058~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/s07-03-058/",
+      "credit": "JSC",
+      "imageAssetId": "s07-03-058",
+      "fallbackImages": [
+        {
+          "imageAssetId": "s36-151-225",
+          "image": "https://images-assets.nasa.gov/image/s36-151-225/s36-151-225~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/s36-151-225/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "What are the swirling plumes often visible where large rivers meet the sea?",
+      "answers": [
+        "Sediment carried downstream by river water",
+        "Deep-sea volcanic magma"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aurora-colors",
+      "date": "2027-01-09",
+      "title": "Why are auroras usually green or red?",
+      "summary": "Solar-driven particles collide with oxygen and nitrogen high in the atmosphere; oxygen glows green lower down and deep red higher up.",
+      "detail": "Nitrogen atoms add violet and blue edges when energetic particle showers reach deeper altitudes.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/S39-25-006/S39-25-006~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/S39-25-006/",
+      "credit": "JSC",
+      "imageAssetId": "S39-25-006",
+      "fallbackImages": [
+        {
+          "imageAssetId": "S39-23-036",
+          "image": "https://images-assets.nasa.gov/image/S39-23-036/S39-23-036~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/S39-23-036/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "What determines the colors seen in an aurora?",
+      "answers": [
+        "Which atmospheric gases are struck and at what altitude",
+        "Reflected color from Earth’s oceans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "apollo-earthrise",
+      "date": "2027-01-10",
+      "title": "Why did Apollo 8’s Earthrise photo transform how we view Earth?",
+      "summary": "Photographed by astronauts orbiting the Moon in 1968, it showed colorful, fragile Earth rising above a stark gray lunar horizon.",
+      "detail": "Seeing Earth isolated in black space helped spark a global appreciation of our shared planetary home.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "sourceLabel": "NASA: Moon facts",
+      "image": "https://images-assets.nasa.gov/image/as8-14-2392/as8-14-2392~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/as8-14-2392/",
+      "credit": "JSC",
+      "imageAssetId": "as8-14-2392",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e001282",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001282/GSFC_20171208_Archive_e001282~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001282/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "What did Apollo 8 astronauts photograph rising above the Moon’s horizon?",
+      "answers": [
+        "A sunlit, blue-and-white Earth",
+        "Saturn and its rings"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "skylab-early-station",
+      "date": "2027-01-11",
+      "title": "What was Skylab?",
+      "summary": "Launched in 1973 from a modified Saturn V stage, Skylab was America’s first space station and hosted three crews in Earth orbit.",
+      "detail": "Astronauts aboard Skylab tested long-duration living in microgravity and captured thousands of solar and Earth observations.",
+      "source": "https://www.nasa.gov/humans-in-space/",
+      "sourceLabel": "NASA: Humans in Space",
+      "image": "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/sl4-143-4707/",
+      "credit": "JSC",
+      "imageAssetId": "sl4-143-4707",
+      "fallbackImages": [
+        {
+          "imageAssetId": "sl4-143-4706",
+          "image": "https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/sl4-143-4706/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "What milestone did Skylab represent in 1973?",
+      "answers": [
+        "NASA’s first orbiting space station",
+        "The first rover on Mars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lunar-farside-highlands",
+      "date": "2027-01-12",
+      "title": "Why does the Moon’s far side look so different from the near side?",
+      "summary": "The far side has a thicker crust packed with ancient impact craters and very few of the dark volcanic plains common on the near side.",
+      "detail": "Because the Moon is tidally locked, spacecraft were needed before humans ever saw the far side.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "sourceLabel": "NASA: Moon facts",
+      "image": "https://images-assets.nasa.gov/image/as16-121-19407/as16-121-19407~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/as16-121-19407/",
+      "credit": "JSC",
+      "imageAssetId": "as16-121-19407",
+      "fallbackImages": [
+        {
+          "imageAssetId": "as14-72-09975",
+          "image": "https://images-assets.nasa.gov/image/as14-72-09975/as14-72-09975~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/as14-72-09975/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "How does the Moon’s far side differ from the side facing Earth?",
+      "answers": [
+        "It is more heavily cratered with far fewer dark volcanic plains",
+        "It is covered in liquid water"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lunar-bright-rays",
+      "date": "2027-01-13",
+      "title": "What are the bright streaks radiating from some lunar craters?",
+      "summary": "They are rays of freshly pulverized, reflective rock blasted outward across the darker lunar soil during relatively young impacts.",
+      "detail": "Over hundreds of millions of years, tiny micrometeorite impacts darken rays until they fade into the background.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "sourceLabel": "NASA: Moon facts",
+      "image": "https://images-assets.nasa.gov/image/as11-42-6285/as11-42-6285~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/as11-42-6285/",
+      "credit": "JSC",
+      "imageAssetId": "as11-42-6285",
+      "fallbackImages": [
+        {
+          "imageAssetId": "as13-60-8675",
+          "image": "https://images-assets.nasa.gov/image/as13-60-8675/as13-60-8675~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/as13-60-8675/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "What do long bright rays around a lunar crater indicate?",
+      "answers": [
+        "Freshly excavated rock from a relatively young impact",
+        "Rivers of frozen milk"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lunar-tsiolkovsky",
+      "date": "2027-01-14",
+      "title": "What makes Tsiolkovsky crater stand out on the Moon’s far side?",
+      "summary": "Unlike most far-side craters, Tsiolkovsky holds a smooth pool of dark volcanic basalt around a towering central peak.",
+      "detail": "Its stark contrast against bright surrounding highlands made it a landmark for Apollo astronauts orbiting the Moon.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "sourceLabel": "NASA: Moon facts",
+      "image": "https://images-assets.nasa.gov/image/as15-97-13160/as15-97-13160~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/as15-97-13160/",
+      "credit": "JSC",
+      "imageAssetId": "as15-97-13160",
+      "fallbackImages": [
+        {
+          "imageAssetId": "S71-44670",
+          "image": "https://images-assets.nasa.gov/image/S71-44670/S71-44670~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/S71-44670/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "What fills the flat dark floor inside Tsiolkovsky crater?",
+      "answers": [
+        "Ancient solidified volcanic lava (basalt)",
+        "Deep lunar ocean water"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "apollo-11-surface",
+      "date": "2027-01-15",
+      "title": "Why do Apollo astronaut footprints stay crisp on the Moon?",
+      "summary": "Without wind, rain, or flowing water on the Moon, footprints pressed into lunar dust can survive for millions of years.",
+      "detail": "Only occasional tiny micrometeorites or future spacecraft exhaust disturb the surface.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "sourceLabel": "NASA: Moon facts",
+      "image": "https://images-assets.nasa.gov/image/PIA24439/PIA24439~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA24439/",
+      "credit": "NASA",
+      "imageAssetId": "PIA24439",
+      "fallbackImages": [
+        {
+          "imageAssetId": "as11-37-5545",
+          "image": "https://images-assets.nasa.gov/image/as11-37-5545/as11-37-5545~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/as11-37-5545/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why haven’t Apollo footprints blown away after decades on the Moon?",
+      "answers": [
+        "The Moon lacks wind and weather to erode the dust",
+        "Astronauts poured concrete over them"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "apollo-12-surveyor",
+      "date": "2027-01-16",
+      "title": "Why did Apollo 12 land next to the uncrewed Surveyor 3 lander?",
+      "summary": "Landing within walking distance of Surveyor 3 proved astronauts could achieve pinpoint landings on another world.",
+      "detail": "Crew members retrieved camera parts from Surveyor 3 to study how two years in the lunar environment affected hardware.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "sourceLabel": "NASA: Moon facts",
+      "image": "https://images-assets.nasa.gov/image/as11-37-5505/as11-37-5505~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/as11-37-5505/",
+      "credit": "JSC",
+      "imageAssetId": "as11-37-5505",
+      "fallbackImages": [
+        {
+          "imageAssetId": "S69-32245",
+          "image": "https://images-assets.nasa.gov/image/S69-32245/S69-32245~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/S69-32245/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why did Apollo 12 visit the earlier Surveyor 3 spacecraft?",
+      "answers": [
+        "To demonstrate pinpoint landing and inspect aged lunar hardware",
+        "To refuel the Apollo rocket"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lunar-fission-power",
+      "date": "2027-01-17",
+      "title": "Why does NASA study compact fission power for the Moon?",
+      "summary": "Nighttime on most of the Moon lasts about 14 Earth days, making continuous solar power challenging without massive batteries.",
+      "detail": "Compact nuclear fission systems could supply steady electricity through long lunar nights and inside shadowed craters.",
+      "source": "https://www.nasa.gov/missions/artemis/",
+      "sourceLabel": "NASA: Artemis",
+      "image": "https://images-assets.nasa.gov/image/6900956/6900956~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/6900956/",
+      "credit": "MSFC",
+      "imageAssetId": "6900956",
+      "fallbackImages": [
+        {
+          "imageAssetId": "as10-34-5173",
+          "image": "https://images-assets.nasa.gov/image/as10-34-5173/as10-34-5173~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/as10-34-5173/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why is reliable non-solar power useful for long-term lunar bases?",
+      "answers": [
+        "Lunar night lasts roughly 14 Earth days at a stretch",
+        "Sunlight never reaches the Moon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "perseverance-wheels",
+      "date": "2027-01-18",
+      "title": "Why are Mars rover wheels made of machined aluminum with cleats?",
+      "summary": "Engineers thickened and reshaped Perseverance’s aluminum wheels after sharp Martian rocks punctured Curiosity’s earlier wheels.",
+      "detail": "Curved grousers (cleats) help the rover grip sand dunes and climb rocky slopes.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/KSC-20200402-PH-JPL01_0001/KSC-20200402-PH-JPL01_0001~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/KSC-20200402-PH-JPL01_0001/",
+      "credit": "KSC",
+      "imageAssetId": "KSC-20200402-PH-JPL01_0001",
+      "fallbackImages": [
+        {
+          "imageAssetId": "KSC-20200402-PH-JPL01_0002",
+          "image": "https://images-assets.nasa.gov/image/KSC-20200402-PH-JPL01_0002/KSC-20200402-PH-JPL01_0002~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/KSC-20200402-PH-JPL01_0002/",
+          "credit": "KSC"
+        }
+      ],
+      "question": "What prompted design improvements to Perseverance’s rover wheels?",
+      "answers": [
+        "Sharp rocks wore down earlier rover wheels on Mars",
+        "Mars has deep mud swamps"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "perseverance-landing",
+      "date": "2027-01-19",
+      "title": "What are the “seven minutes of terror” during a Mars landing?",
+      "summary": "Because radio signals take several minutes to reach Earth, a Mars rover must execute entry, parachute deployment, and touchdown entirely on its own.",
+      "detail": "By the time engineers receive confirmation of entry, the spacecraft has already landed—or failed—minutes earlier.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/PIA24342/PIA24342~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA24342/",
+      "credit": "NASA/JPL-Caltech",
+      "imageAssetId": "PIA24342",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA24343",
+          "image": "https://images-assets.nasa.gov/image/PIA24343/PIA24343~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA24343/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Why must Mars rovers land autonomously without human steering?",
+      "answers": [
+        "Signal travel time makes real-time control from Earth impossible",
+        "Mars has no radio antennas for landing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "curiosity-selfie",
+      "date": "2027-01-20",
+      "title": "How can a Mars rover take a selfie without showing its arm?",
+      "summary": "The rover rotates a wrist-mounted camera to capture dozens of overlapping frames, keeping the robotic arm angled outside each shot.",
+      "detail": "Image teams later stitch the frames into a mosaic showing the rover in its Martian landscape.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/PIA15115/PIA15115~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA15115/",
+      "credit": "NASA/JPL-Caltech/Cornell/Arizona State Univ.",
+      "imageAssetId": "PIA15115",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA04824",
+          "image": "https://images-assets.nasa.gov/image/PIA04824/PIA04824~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA04824/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "How are Mars rover self-portraits created?",
+      "answers": [
+        "By stitching multiple arm-camera frames that exclude the arm itself",
+        "By a second astronaut standing nearby"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mars-soil-chemistry",
+      "date": "2027-01-21",
+      "title": "Why do Mars rovers carry tiny chemistry labs inside their bodies?",
+      "summary": "Built-in spectrometers and ovens analyze crushed rock and soil on site to identify minerals formed in ancient liquid water.",
+      "detail": "Understanding Martian rock chemistry reveals whether lakes and deltas once offered habitable conditions.",
+      "source": "https://science.nasa.gov/mars/facts/",
+      "sourceLabel": "NASA: Mars facts",
+      "image": "https://images-assets.nasa.gov/image/PIA04823/PIA04823~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA04823/",
+      "credit": "NASA/JPL",
+      "imageAssetId": "PIA04823",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA04834",
+          "image": "https://images-assets.nasa.gov/image/PIA04834/PIA04834~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA04834/",
+          "credit": "NASA/JPL"
+        }
+      ],
+      "question": "What do Mars rover onboard labs look for in rocks and soil?",
+      "answers": [
+        "Minerals and chemistry clues to past water and habitability",
+        "Fossilized modern trees"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "black-hole-accretion",
+      "date": "2027-01-22",
+      "title": "Why do black holes often shine brightly in X-rays and light?",
+      "summary": "While nothing escapes from inside the event horizon, gas spiraling rapidly inward outside it heats up to millions of degrees and glows fiercely.",
+      "detail": "Friction and magnetic fields in this accretion disk make active black holes visible across billions of light-years.",
+      "source": "https://science.nasa.gov/universe/black-holes/",
+      "sourceLabel": "NASA: Black holes",
+      "image": "https://images-assets.nasa.gov/image/PIA04206/PIA04206~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA04206/",
+      "credit": "JPL",
+      "imageAssetId": "PIA04206",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e000415",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000415/GSFC_20171208_Archive_e000415~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000415/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "Where does the bright light seen around active black holes come from?",
+      "answers": [
+        "Superheated gas swirling outside the event horizon",
+        "Light escaping from inside the black hole"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "supermassive-black-holes",
+      "date": "2027-01-23",
+      "title": "Where are supermassive black holes typically found?",
+      "summary": "Nearly every large galaxy—including our Milky Way—harbors a supermassive black hole millions to billions of times the Sun’s mass at its center.",
+      "detail": "Astronomers measure stars whipping rapidly around galactic cores to weigh these central giants.",
+      "source": "https://science.nasa.gov/universe/black-holes/",
+      "sourceLabel": "NASA: Black holes",
+      "image": "https://images-assets.nasa.gov/image/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o/",
+      "credit": "GSFC",
+      "imageAssetId": "behemoth-black-hole-found-in-an-unlikely-place_26209716511_o",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA20865",
+          "image": "https://images-assets.nasa.gov/image/PIA20865/PIA20865~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA20865/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Where do supermassive black holes usually reside?",
+      "answers": [
+        "At the centers of large galaxies",
+        "Orbiting between Earth and the Moon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gravitational-echoes",
+      "date": "2027-01-24",
+      "title": "How do astronomers map gas near a black hole they cannot resolve directly?",
+      "summary": "Using reverberation mapping, they time how long a flash of light near the black hole takes to echo off surrounding gas clouds.",
+      "detail": "That time delay turns light travel time into a ruler for measuring structures too small for telescopes to image directly.",
+      "source": "https://science.nasa.gov/universe/black-holes/",
+      "sourceLabel": "NASA: Black holes",
+      "image": "https://images-assets.nasa.gov/image/PIA23866/PIA23866~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA23866/",
+      "credit": "NASA/JPL-Caltech",
+      "imageAssetId": "PIA23866",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA17253",
+          "image": "https://images-assets.nasa.gov/image/PIA17253/PIA17253~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA17253/",
+          "credit": "NASA/JPL-Caltech/SDSS/NOAO"
+        }
+      ],
+      "question": "What does reverberation mapping use to measure regions near a black hole?",
+      "answers": [
+        "Time delays between central light flashes and disk echoes",
+        "Physical radar probes sent to other galaxies"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "exoplanet-atmospheres",
+      "date": "2027-01-25",
+      "title": "How can telescopes tell what gases surround an exoplanet?",
+      "summary": "As starlight filters through an exoplanet’s atmosphere during a transit, molecules absorb specific wavelengths like a chemical barcode.",
+      "detail": "Webb and Hubble use this transmission spectroscopy to detect water vapor, carbon dioxide, and clouds on distant worlds.",
+      "source": "https://science.nasa.gov/exoplanets/",
+      "sourceLabel": "NASA: Exoplanets",
+      "image": "https://images-assets.nasa.gov/image/PIA09715/PIA09715~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA09715/",
+      "credit": "NASA/JPL-Caltech/ESA/ Institute dAstrophysique de Paris",
+      "imageAssetId": "PIA09715",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA22082",
+          "image": "https://images-assets.nasa.gov/image/PIA22082/PIA22082~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA22082/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "How do astronomers identify gases in an exoplanet’s atmosphere?",
+      "answers": [
+        "By reading missing colors (absorption spectra) in filtered starlight",
+        "By scooping air samples back to Earth"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spitzer-infrared-galaxy",
+      "date": "2027-01-26",
+      "title": "What does infrared light reveal inside the Milky Way’s center?",
+      "summary": "Infrared observatories look past foreground dust to reveal millions of tightly packed stars, glowing gas filaments, and stellar nurseries.",
+      "detail": "Mapping the galactic center helps astronomers trace how stars form in extreme gravitational environments.",
+      "source": "https://science.nasa.gov/universe/galaxies/",
+      "sourceLabel": "NASA: Galaxies",
+      "image": "https://images-assets.nasa.gov/image/PIA03239/PIA03239~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA03239/",
+      "credit": "NASA/JPL-Caltech/University of Wisconsin",
+      "imageAssetId": "PIA03239",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA18912",
+          "image": "https://images-assets.nasa.gov/image/PIA18912/PIA18912~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA18912/",
+          "credit": "ESA/NASA/JPL-Caltech"
+        }
+      ],
+      "question": "Why do astronomers use infrared light to study the Milky Way’s core?",
+      "answers": [
+        "Infrared penetrates thick dust clouds that block visible light",
+        "Visible stars vanish in winter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "thunderstorms-from-space",
+      "date": "2027-01-27",
+      "title": "How high can giant thunderstorm clouds reach on Earth?",
+      "summary": "Strong updrafts push storm clouds 12 to 18 kilometers upward until they hit the stable stratosphere and spread out into flat anvil tops.",
+      "detail": "Astronauts on the ISS regularly photograph these towering cumulonimbus anvils lighting up with lightning at night.",
+      "source": "https://science.nasa.gov/earth/facts/",
+      "sourceLabel": "NASA: Earth facts",
+      "image": "https://images-assets.nasa.gov/image/s49-71-042/s49-71-042~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/s49-71-042/",
+      "credit": "JSC",
+      "imageAssetId": "s49-71-042",
+      "fallbackImages": [
+        {
+          "imageAssetId": "iss040e117941",
+          "image": "https://images-assets.nasa.gov/image/iss040e117941/iss040e117941~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/iss040e117941/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why do tall thunderstorm clouds flatten into an anvil shape near the top?",
+      "answers": [
+        "Rising air spreads outward at the boundary with the stratosphere",
+        "Spacecraft wakes push them sideways"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "voyager-gold-record",
+      "date": "2027-01-28",
+      "title": "What message do the Voyager spacecraft carry beyond the Solar System?",
+      "summary": "Each Voyager carries a gold-plated copper phonograph record holding greetings, music, natural sounds, and images from Earth.",
+      "detail": "Designed to endure for hundreds of millions of years, the Golden Records serve as a cultural time capsule in interstellar space.",
+      "source": "https://science.nasa.gov/mission/voyager/",
+      "sourceLabel": "NASA: Voyager Mission",
+      "image": "https://images-assets.nasa.gov/image/PIA14113/PIA14113~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/PIA14113/",
+      "credit": "NASA/JPL-Caltech",
+      "imageAssetId": "PIA14113",
+      "fallbackImages": [
+        {
+          "imageAssetId": "PIA21741",
+          "image": "https://images-assets.nasa.gov/image/PIA21741/PIA21741~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/PIA21741/",
+          "credit": "NASA/JPL-Caltech"
+        }
+      ],
+      "question": "What is stored on the Voyager Golden Records?",
+      "answers": [
+        "Sounds, music, greetings, and images representing Earth",
+        "Spare solar panels for Mars"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "iss-space-crops",
+      "date": "2027-01-29",
+      "title": "Why do astronauts grow leafy greens aboard the Space Station?",
+      "summary": "Testing plant growth in microgravity teaches scientists how to provide fresh nutrients and support crew well-being on long deep-space voyages.",
+      "detail": "Without gravity pulling water downward, space plant chambers rely on LED lighting and controlled root moisture.",
+      "source": "https://www.nasa.gov/international-space-station/",
+      "sourceLabel": "NASA: International Space Station",
+      "image": "https://images-assets.nasa.gov/image/KSC-20171017-PH_ISS01_0001/KSC-20171017-PH_ISS01_0001~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/KSC-20171017-PH_ISS01_0001/",
+      "credit": "KSC",
+      "imageAssetId": "KSC-20171017-PH_ISS01_0001",
+      "fallbackImages": [
+        {
+          "imageAssetId": "iss040e007403",
+          "image": "https://images-assets.nasa.gov/image/iss040e007403/iss040e007403~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/iss040e007403/",
+          "credit": "JSC"
+        }
+      ],
+      "question": "Why are plant experiments important for future deep-space missions?",
+      "answers": [
+        "To learn how to grow fresh food reliably in microgravity",
+        "Because plants produce rocket fuel directly"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "solar-flux-ropes",
+      "date": "2027-01-30",
+      "title": "What are magnetic flux ropes on the Sun?",
+      "summary": "They are twisted ropes of magnetic field lines carrying solar plasma; when unstable, they can erupt into coronal mass ejections.",
+      "detail": "Solar observatories watch these magnetic structures closely to improve space-weather forecasts.",
+      "source": "https://science.nasa.gov/sun/facts/",
+      "sourceLabel": "NASA: Sun facts",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001554/GSFC_20171208_Archive_e001554~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001554/",
+      "credit": "GSFC",
+      "imageAssetId": "GSFC_20171208_Archive_e001554",
+      "fallbackImages": [
+        {
+          "imageAssetId": "GSFC_20171208_Archive_e001209",
+          "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001209/GSFC_20171208_Archive_e001209~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001209/",
+          "credit": "GSFC"
+        }
+      ],
+      "question": "What can happen when a magnetic flux rope on the Sun destabilizes?",
+      "answers": [
+        "It can erupt outward as a coronal mass ejection",
+        "It freezes the Sun’s equator"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "small-rockets-science",
+      "date": "2027-01-31",
+      "title": "How do small launch vehicles help space science?",
+      "summary": "Compact rockets let researchers place smaller climate and technology satellites directly into specialized orbits on flexible schedules.",
+      "detail": "For example, NASA’s PREFIRE polar climate satellites launched on dedicated small rockets to measure heat escaping Earth’s poles.",
+      "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/",
+      "sourceLabel": "NASA: Learning resources",
+      "image": "https://images-assets.nasa.gov/image/KSC-20240525-PH-RKL01_0003/KSC-20240525-PH-RKL01_0003~thumb.jpg",
+      "imageLink": "https://images.nasa.gov/details/KSC-20240525-PH-RKL01_0003/",
+      "credit": "KSC",
+      "imageAssetId": "KSC-20240525-PH-RKL01_0003",
+      "fallbackImages": [
+        {
+          "imageAssetId": "KSC-20240525-PH-RKL01_0001",
+          "image": "https://images-assets.nasa.gov/image/KSC-20240525-PH-RKL01_0001/KSC-20240525-PH-RKL01_0001~thumb.jpg",
+          "imageLink": "https://images.nasa.gov/details/KSC-20240525-PH-RKL01_0001/",
+          "credit": "KSC"
+        }
+      ],
+      "question": "How can small rockets benefit targeted Earth and space science missions?",
+      "answers": [
+        "By placing compact satellites directly into specialized orbits",
+        "By replacing all space telescopes with balloons"
+      ],
+      "correct": 0
     }
   ]
 }

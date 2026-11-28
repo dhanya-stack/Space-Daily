@@ -14,13 +14,15 @@ class LearningCatalogueTests(unittest.TestCase):
         cls.discoveries = json.loads((ROOT / "data" / "discoveries.json").read_text(encoding="utf-8"))["discoveries"]
         cls.subjects = json.loads((ROOT / "data" / "learning-paths.json").read_text(encoding="utf-8"))["subjects"]
 
-    def test_discovery_catalogue_has_thirty_unique_reviewed_dates(self):
-        self.assertEqual(30, len(self.discoveries))
+    def test_discovery_catalogue_has_unique_consecutive_reviewed_dates(self):
+        self.assertEqual(100, len(self.discoveries))
         dates = [dt.date.fromisoformat(item["date"]) for item in self.discoveries]
-        self.assertEqual(30, len(set(dates)))
+        self.assertEqual(100, len(set(dates)))
         self.assertEqual(sorted(dates), dates)
         self.assertEqual(dt.date(2026, 10, 24), dates[0])
-        self.assertEqual(dt.date(2026, 11, 22), dates[-1])
+        self.assertEqual(dt.date(2027, 1, 31), dates[-1])
+        self.assertEqual(100, len({item["id"] for item in self.discoveries}))
+        self.assertEqual(100, len({item["title"] for item in self.discoveries}))
 
     def test_discoveries_have_authoritative_sources_and_consistent_quizzes(self):
         for item in self.discoveries:
@@ -46,7 +48,7 @@ class LearningCatalogueTests(unittest.TestCase):
                 self.assertEqual(fallback["imageAssetId"], image_url_pattern.fullmatch(fallback["image"]).group(1))
                 self.assertEqual(fallback["imageAssetId"], detail_url_pattern.fullmatch(fallback["imageLink"]).group(1))
                 asset_ids.append(fallback["imageAssetId"])
-        self.assertEqual(60, len(asset_ids))
+        self.assertEqual(200, len(asset_ids))
         self.assertEqual(len(asset_ids), len(set(asset_ids)), "primary, fallback, or rendition source is repeated")
 
     def test_course_has_three_subjects_fifteen_chapters_and_actual_lessons(self):
