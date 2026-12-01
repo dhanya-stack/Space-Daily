@@ -1,6 +1,46 @@
 {
   "news": [
     {
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "date": "Tue, 01 Dec 2026 17:00:05 +0000",
+      "description": "Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+    },
+    {
+      "title": "Hubble Spots Sea of Stars",
+      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "date": "Tue, 01 Dec 2026 16:13:32 +0000",
+      "description": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA's Hubble Space Telescope. This image, along with two others, focuses",
+      "category": "Discovery",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg"
+    },
+    {
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+      "date": "Tue, 01 Dec 2026 05:05:00 +0000",
+      "description": "What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can. To find o",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+    },
+    {
+      "title": "Nor’easter Churns Atlantic Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "date": "Tue, 01 Dec 2026 05:00:00 +0000",
+      "description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+    },
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "date": "Mon, 30 Nov 2026 16:16:57 +0000",
+      "description": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With",
+      "category": "Discovery",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg"
+    },
+    {
       "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
       "date": "Mon, 30 Nov 2026 05:05:00 +0000",
@@ -23,46 +63,6 @@
       "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch",
       "category": "Discovery",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg"
-    },
-    {
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-      "date": "Sun, 29 Nov 2026 05:05:00 +0000",
-      "description": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isol",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
-    },
-    {
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-      "date": "Sat, 28 Nov 2026 05:05:00 +0000",
-      "description": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV c",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
-    },
-    {
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "date": "Fri, 27 Nov 2026 15:01:00 +0000",
-      "description": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg"
-    },
-    {
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "date": "Fri, 27 Nov 2026 14:22:00 +0000",
-      "description": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.",
-      "category": "NASA update",
-      "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg"
-    },
-    {
-      "title": "APOD: 2026 November 27 – The Moon Watchers",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "date": "Fri, 27 Nov 2026 05:05:00 +0000",
-      "description": "On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase. Known to some as a Beaver Moon, November's Full Moon was also near perigee, the closest point in its elliptical orbit arou",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-11-30",
-    "title": "Supermoon Before Star Cluster",
-    "explanation": " Explanation:  Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of  our Moon  takes it nearly in front of the famous  Pleiades star cluster , which is far in the distance. The technical term for the event is a  conjunction , and the Moon is famous for its passings  near   all   planets  and several well-known  bright stars . The Moon's tilted and  precessing orbit  makes occultations -- when it passes directly in front of part of the  Seven Sisters star cluster  -- bunchy, with the current epoch  starting in 2023  and continuing monthly until 2029. After that, though, the next occultation  won't occur  until 2042. Taken from  Dhaka ,  Bangladesh , last week, the  featured image  is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's  iconic blue glow . The full Moon captured, known in some cultures as a  Beaver Moon , was slightly closer than usual, causing its larger-than-usual appearance known as a  supermoon .   Tomorrow's picture:  open space",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=3200&h=4000&fit=clip",
-    "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-    "credit": " Zubuyer Kaolin ",
-    "alt": "A cluster of stars dominated by bright blue stars appears in the top half the frame, with dust spread around. To the lower right is a nearly full Moon.",
+    "date": "2026-12-01",
+    "title": "Asteroids Didymos and Dimorphos After Impact",
+    "explanation": " Explanation:  What happens to a small asteroid if you crash something into it? That is what  NASA 's  DART mission  found out in 2022 when visiting the asteroid pair of  Didymos  and its target moonlet  Dimorphos . The goal was  planetary defense  -- to see if a potentially  hazardous asteroid  could be effectively deflected. Humanity learned that, indeed,  sometimes it can . To find out more details of what happened, though,  ESA  launched the  Hera mission , which arrived in late October to image the  asteroid pair . In the  featured Hera image , the larger  Didymos  looks just like it used to -- but  impacted Dimorphos , on the upper left, does not. Close inspection shows that smaller  Dimorphos  now has a new  flattened  region roughly the size of a stadium. This region will be closely studied to see how  future Earth-defense  impactors might be even better designed.   Tomorrow's picture:  a bell",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+    "credit": " ESA ,  Hera mission ",
+    "alt": "A dark sky shows two rocky asteroids. The larger one on the  lower right has many surface boulders, while the smaller on the the upper left has an unusually flat region on its right side.",
     "media_type": "image"
   },
-  "updated": "2026-11-30T11:00:03.937338+00:00"
+  "updated": "2026-12-01T18:35:00.426929+00:00"
 }
