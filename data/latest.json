@@ -1,68 +1,64 @@
 {
   "news": [
     {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "date": "Wed, 02 Dec 2026 20:22:56 +0000",
-      "description": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg"
-    },
-    {
-      "title": "Approach Above Africa",
-      "link": "https://www.nasa.gov/image-article/approach-above-africa/",
-      "date": "Wed, 02 Dec 2026 18:18:09 +0000",
-      "description": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg"
-    },
-    {
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-      "date": "Wed, 02 Dec 2026 17:55:37 +0000",
-      "description": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/swot-el-nino-kelvin-wave-animation-thumbnail.jpg"
-    },
-    {
-      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-      "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-      "date": "Wed, 02 Dec 2026 17:04:56 +0000",
-      "description": "American Geophysical Union (AGU) 2026",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/content/dam/science/astro/programs/cosmic-origins/images/misc/NASA-Meatball-Feature5.png/jcr:content/renditions/cq5dam.web.1280.1280.png"
-    },
-    {
-      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-      "date": "Wed, 02 Dec 2026 05:05:00 +0000",
-      "description": "Is it a planetary nebula? A bow shock? Or a Strömgren sphere? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas. Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas and dust. The star’s remaining hot core energizes the surrounding gas, making it glow as a planetary nebula. Abe",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "date": "Sat, 05 Dec 2026 05:05:00 +0000",
+      "description": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a gl",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Abell35.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1024&h=627&fit=clip"
     },
     {
-      "title": "Shades of Autumn and Winter in Japan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "date": "Wed, 02 Dec 2026 05:01:00 +0000",
-      "description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "date": "Sat, 05 Dec 2026 00:20:06 +0000",
+      "description": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip"
     },
     {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "date": "Tue, 01 Dec 2026 20:00:48 +0000",
-      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/ai-for-science/Bridge-video-still.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "date": "Fri, 04 Dec 2026 17:19:39 +0000",
+      "description": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano",
+      "category": "NASA update"
     },
     {
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "date": "Tue, 01 Dec 2026 17:00:05 +0000",
-      "description": "Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "category": "NASA update"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "date": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling b",
+      "category": "NASA update"
+    },
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "date": "Fri, 04 Dec 2026 05:05:00 +0000",
+      "description": "Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1024&h=1024&fit=clip"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "date": "Fri, 04 Dec 2026 05:01:00 +0000",
+      "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&h=682&fit=clip"
+    },
+    {
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "date": "Thu, 03 Dec 2026 21:14:28 +0000",
+      "description": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment ",
+      "category": "NASA update"
     }
   ],
   "gallery": {
@@ -244,28 +240,28 @@
         "credit": "KSC"
       },
       {
-        "title": "Dawn Spacecraft Processing",
-        "image": "https://images-assets.nasa.gov/image/KSC-07PD-0865/KSC-07PD-0865~thumb.jpg",
-        "link": "https://images.nasa.gov/details/KSC-07PD-0865/",
+        "title": "Artemis III Spacecraft",
+        "image": "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0008/KSC-20261203-PH-CSH01-0008~thumb.jpg",
+        "link": "https://images.nasa.gov/details/KSC-20261203-PH-CSH01-0008/",
         "credit": "KSC"
       },
       {
-        "title": "Dawn Spacecraft Processing",
-        "image": "https://images-assets.nasa.gov/image/KSC-07PD-0858/KSC-07PD-0858~thumb.jpg",
-        "link": "https://images.nasa.gov/details/KSC-07PD-0858/",
+        "title": "Artemis III Spacecraft",
+        "image": "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0010/KSC-20261203-PH-CSH01-0010~thumb.jpg",
+        "link": "https://images.nasa.gov/details/KSC-20261203-PH-CSH01-0010/",
         "credit": "KSC"
       }
     ]
   },
   "apod": {
-    "date": "2026-12-03",
-    "title": "The Dragon's Egg",
-    "explanation": " Explanation:   Here there be dragons ? There are no actual dragons in space, but the  featured image  shows a beautiful  emission nebula  called the  Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the  Dragons of Ara . What we see as the \" egg \" is gas that was ejected from the central star and is  ionized  by its radiation. This seemingly  central star  is still the object of active studies. It is a binary of two massive  O-type   stars , possibly the result of an  earlier merger in a triple star system . They orbit each other so  closely  that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using  spectroscopy  allows us to tell them apart. In some East Asian stories,  dragons  protect treasures of wisdom instead of  gold . The Dragon's Egg is helping us to improve our knowledge of the fates and properties of massive stars.   Tomorrow's picture:  what's next?",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-    "credit": " Anirudh Shastry ",
-    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
+    "date": "2026-12-05",
+    "title": "MESSENGER's First Day",
+    "explanation": " Explanation:  One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth.  On Mercury a solar day  is about 176 Earth days long and  beginning in April 2011 , during its first Mercury solar day in orbit, the  MESSENGER spacecraft  imaged nearly the entire surface of the  innermost planet .   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands  of images  made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude  meridian . After more than 4 years in Mercury orbit, the MESSENGER spacecraft was  targeted to impact  the surface on April 30, 2015. That marked the end of the first Mercury orbiter's  pioneering exploration  of the rocky terrestrial world.   Tomorrow's picture:  Sunday's Childe",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+    "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+    "credit": " NASA / JHU APL / CIW ",
+    "alt": "Two maps of a hemisphere of Mercury.  One in black and white and one in color.",
     "media_type": "image"
   },
-  "updated": "2026-12-04T02:50:20.207717+00:00"
+  "updated": "2026-12-05T10:09:13.075090+00:00"
 }
