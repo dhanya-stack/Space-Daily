@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "date": "Sun, 06 Dec 2026 05:05:00 +0000",
+      "description": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sound",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip"
+    },
+    {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
       "date": "Sat, 05 Dec 2026 05:05:00 +0000",
@@ -21,21 +29,24 @@
       "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "date": "Fri, 04 Dec 2026 17:19:39 +0000",
       "description": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano",
-      "category": "NASA update"
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg"
     },
     {
       "title": "NASA, Italy to Provide Update on Moon Base Plans",
       "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
       "date": "Fri, 04 Dec 2026 15:22:27 +0000",
-      "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
-      "category": "NASA update"
+      "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
     },
     {
       "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
       "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
       "date": "Fri, 04 Dec 2026 15:01:22 +0000",
-      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling b",
-      "category": "NASA update"
+      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg"
     },
     {
       "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
@@ -52,13 +63,6 @@
       "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
       "category": "NASA update",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&h=682&fit=clip"
-    },
-    {
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "date": "Thu, 03 Dec 2026 21:14:28 +0000",
-      "description": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment ",
-      "category": "NASA update"
     }
   ],
   "gallery": {
@@ -263,5 +267,5 @@
     "alt": "Two maps of a hemisphere of Mercury.  One in black and white and one in color.",
     "media_type": "image"
   },
-  "updated": "2026-12-05T10:09:13.075090+00:00"
+  "updated": "2026-12-06T09:51:38.101247+00:00"
 }
