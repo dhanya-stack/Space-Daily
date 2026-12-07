@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "date": "Mon, 07 Dec 2026 05:05:00 +0000",
+      "description": "What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, thou",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1024&h=689&fit=clip"
+    },
+    {
+      "title": "A Greener Anatahan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "date": "Mon, 07 Dec 2026 05:00:00 +0000",
+      "description": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip"
+    },
+    {
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
       "date": "Sun, 06 Dec 2026 05:05:00 +0000",
@@ -47,22 +63,6 @@
       "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that",
       "category": "NASA update",
       "image": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "date": "Fri, 04 Dec 2026 05:05:00 +0000",
-      "description": "Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1024&h=1024&fit=clip"
-    },
-    {
-      "title": "Major Storm Soaks Southern California",
-      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "date": "Fri, 04 Dec 2026 05:01:00 +0000",
-      "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&h=682&fit=clip"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-05",
-    "title": "MESSENGER's First Day",
-    "explanation": " Explanation:  One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth.  On Mercury a solar day  is about 176 Earth days long and  beginning in April 2011 , during its first Mercury solar day in orbit, the  MESSENGER spacecraft  imaged nearly the entire surface of the  innermost planet .   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands  of images  made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude  meridian . After more than 4 years in Mercury orbit, the MESSENGER spacecraft was  targeted to impact  the surface on April 30, 2015. That marked the end of the first Mercury orbiter's  pioneering exploration  of the rocky terrestrial world.   Tomorrow's picture:  Sunday's Childe",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
-    "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-    "credit": " NASA / JHU APL / CIW ",
-    "alt": "Two maps of a hemisphere of Mercury.  One in black and white and one in color.",
+    "date": "2026-12-07",
+    "title": "Deep Andromeda",
+    "explanation": " Explanation:  What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by  planet Earth -based astronomers because it is the nearest large  spiral galaxy . To many,  M31  is a familiar sight, with its dark  dust lane s, bright  yellowish core , and  spiral arms  traced by clouds of  bright blue stars . The  featured image  of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing  ionized   oxygen  and  hydrogen  gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive  interstellar clouds  in and around our  Milky Way Galaxy . Some of the lighter clouds around the disk, though, likely result from stars  actually associated  with Andromeda.   Tomorrow's Picture:  Roman Sees  ",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+    "credit": " Kay Ogetay ",
+    "alt": "See Explanation. Clicking on the picture will download the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-06T09:51:38.101247+00:00"
+  "updated": "2026-12-07T10:57:18.895171+00:00"
 }
