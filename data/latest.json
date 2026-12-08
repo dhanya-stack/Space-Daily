@@ -1,68 +1,67 @@
 {
   "news": [
     {
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "date": "Mon, 07 Dec 2026 05:05:00 +0000",
-      "description": "What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, thou",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "date": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "description": "How do stars form and die? To help answer this question, NASA's new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near youn",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1024&h=689&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1024&h=637&fit=clip"
     },
     {
-      "title": "A Greener Anatahan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "date": "Mon, 07 Dec 2026 05:00:00 +0000",
-      "description": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "date": "Mon, 07 Dec 2026 23:12:16 +0000",
+      "description": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU)",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg"
     },
     {
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "date": "Sun, 06 Dec 2026 05:05:00 +0000",
-      "description": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sound",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "date": "Mon, 07 Dec 2026 20:37:09 +0000",
+      "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg"
     },
     {
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "date": "Sat, 05 Dec 2026 05:05:00 +0000",
-      "description": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a gl",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "date": "Mon, 07 Dec 2026 20:36:30 +0000",
+      "description": "Explore Roman's Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1024&h=627&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=979&h=1024&fit=clip"
     },
     {
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "date": "Sat, 05 Dec 2026 00:20:06 +0000",
-      "description": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip"
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "date": "Mon, 07 Dec 2026 20:36:13 +0000",
+      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=926&h=1024&fit=clip"
     },
     {
-      "title": "Artemis III Crew Inspects Orion",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "date": "Fri, 04 Dec 2026 17:19:39 +0000",
-      "description": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg"
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "date": "Mon, 07 Dec 2026 20:34:40 +0000",
+      "description": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1024&h=694&fit=clip"
     },
     {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
-      "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "date": "Mon, 07 Dec 2026 20:32:40 +0000",
+      "description": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg?w=1024&h=676&fit=clip"
     },
     {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "date": "Fri, 04 Dec 2026 15:01:22 +0000",
-      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg"
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "date": "Mon, 07 Dec 2026 20:31:28 +0000",
+      "description": "See a display of the starlight suppressing prowess from NASA's Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "category": "Discovery"
     }
   ],
   "gallery": {
@@ -258,14 +257,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-07",
-    "title": "Deep Andromeda",
-    "explanation": " Explanation:  What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by  planet Earth -based astronomers because it is the nearest large  spiral galaxy . To many,  M31  is a familiar sight, with its dark  dust lane s, bright  yellowish core , and  spiral arms  traced by clouds of  bright blue stars . The  featured image  of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing  ionized   oxygen  and  hydrogen  gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive  interstellar clouds  in and around our  Milky Way Galaxy . Some of the lighter clouds around the disk, though, likely result from stars  actually associated  with Andromeda.   Tomorrow's Picture:  Roman Sees  ",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-    "credit": " Kay Ogetay ",
-    "alt": "See Explanation. Clicking on the picture will download the highest resolution version available.",
+    "date": "2026-12-08",
+    "title": "Carina Nebula Complex from Roman Space Telescope",
+    "explanation": " Explanation:  How do stars form and die? To help answer this question,  NASA 's new  Nancy Grace Roman Space Telescope  was deployed to image one of the busiest stellar neighborhoods visible from Earth: the  Carina Nebula  Complex. The  featured image  is one of the  first taken  by the new  Roman telescope  and reveals previously unseen details in glowing gas and  dark dust  near young stars. Roman's image  captures  a wide field that includes Carina's  Cosmic Cliffs  of  star formation  on the lower right of the central bubble, imaged in 2022 by the  James Webb Space Telescope . This mostly  infrared  picture has been mapped to different  visible  colors, including the blue-colored  circular arcs  of gas visible on the upper left. Generally,  Roman  will frequently return to its wide fields to allow the exploration of the  variability  of our universe, being projected to reveal evidence of thousands of  extrasolar planets  and  discover  multitudes of  universe -calibrating  supernovas .   Tomorrow:  Gaia planets",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=45680&h=28406&fit=clip",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+    "credit": " NASA ,  STScI ,  Caltech/IPAC ; Processing:  J. DePasquale  (STScI),  A. Pagan  (STScI),  R. Hurt  (Caltech/IPAC),  D. Fadda  (STScI),  M. Rizzo  (NASA-GSFC) ",
+    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-07T10:57:18.895171+00:00"
+  "updated": "2026-12-08T12:47:43.742138+00:00"
 }
