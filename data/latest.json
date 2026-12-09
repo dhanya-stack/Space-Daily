@@ -1,67 +1,68 @@
 {
   "news": [
     {
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-      "date": "Tue, 08 Dec 2026 08:16:43 +0000",
-      "description": "How do stars form and die? To help answer this question, NASA's new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near youn",
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "date": "Wed, 09 Dec 2026 05:05:00 +0000",
+      "description": "Has someone strung up holiday lights across the Milky Way? Today’s video depicts 963 twinkling lights, each associated with a potential exoplanet found by ESA’s Gaia mission using the transit method. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its ligh",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1024&h=637&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=1024&h=512&fit=clip"
     },
     {
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "date": "Mon, 07 Dec 2026 23:12:16 +0000",
-      "description": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU)",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "date": "Wed, 09 Dec 2026 05:01:00 +0000",
+      "description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&h=682&fit=clip"
     },
     {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "date": "Mon, 07 Dec 2026 20:37:09 +0000",
-      "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "date": "Wed, 09 Dec 2026 02:03:37 +0000",
+      "description": "Written by Hayley O'Vell, Ph.D. student at Purdue University",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip"
     },
     {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "date": "Mon, 07 Dec 2026 20:36:30 +0000",
-      "description": "Explore Roman's Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=979&h=1024&fit=clip"
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "date": "Tue, 08 Dec 2026 22:09:10 +0000",
+      "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI)",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg"
     },
     {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "date": "Mon, 07 Dec 2026 20:36:13 +0000",
-      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=926&h=1024&fit=clip"
+      "title": "December 2026 Satellite Puzzler",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "date": "Tue, 08 Dec 2026 22:08:54 +0000",
+      "description": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=982&h=1024&fit=clip"
     },
     {
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "date": "Mon, 07 Dec 2026 20:34:40 +0000",
-      "description": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1024&h=694&fit=clip"
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "date": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
     },
     {
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "date": "Mon, 07 Dec 2026 20:32:40 +0000",
-      "description": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg?w=1024&h=676&fit=clip"
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "date": "Tue, 08 Dec 2026 18:04:11 +0000",
+      "description": "NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1024&h=213&fit=clip"
     },
     {
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "date": "Mon, 07 Dec 2026 20:31:28 +0000",
-      "description": "See a display of the starlight suppressing prowess from NASA's Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "category": "Discovery"
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "date": "Tue, 08 Dec 2026 18:00:51 +0000",
+      "description": "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1024&h=576&fit=clip"
     }
   ],
   "gallery": {
@@ -266,5 +267,5 @@
     "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-08T12:47:43.742138+00:00"
+  "updated": "2026-12-09T14:13:51.387359+00:00"
 }
