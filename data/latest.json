@@ -1,68 +1,68 @@
 {
   "news": [
     {
-      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-      "date": "Wed, 09 Dec 2026 05:05:00 +0000",
-      "description": "Has someone strung up holiday lights across the Milky Way? Today’s video depicts 963 twinkling lights, each associated with a potential exoplanet found by ESA’s Gaia mission using the transit method. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its ligh",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "date": "Thu, 10 Dec 2026 14:40:16 +0000",
+      "description": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg"
+    },
+    {
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "date": "Thu, 10 Dec 2026 05:05:00 +0000",
+      "description": "There are 300 million stars in the full resolution version of this image from the Galactic Center. It is one of the first seven images from NASA's Roman Space Telescope released this week. After its launch in August 30, 2026, Roman completed its three-month journey to L2, an Earth-Sun Lagrange point. The first images, obtained during its commissioning phase,",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=1024&h=512&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1024&fit=clip"
     },
     {
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "date": "Wed, 09 Dec 2026 05:01:00 +0000",
-      "description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "title": "A Wet Turnaround for the Four Corners",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "date": "Thu, 10 Dec 2026 05:01:00 +0000",
+      "description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&h=682&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&h=682&fit=clip"
     },
     {
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "date": "Wed, 09 Dec 2026 02:03:37 +0000",
-      "description": "Written by Hayley O'Vell, Ph.D. student at Purdue University",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip"
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+      "date": "Wed, 09 Dec 2026 23:16:19 +0000",
+      "description": "What began as educational outreach by the local nonprofit Tanana Valley Watershed Association (TVWA) developed into a partnership with the NASA Science",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg?w=682&h=1024&fit=clip"
     },
     {
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "date": "Tue, 08 Dec 2026 22:09:10 +0000",
-      "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI)",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "date": "Wed, 09 Dec 2026 21:58:09 +0000",
+      "description": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg"
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg"
     },
     {
-      "title": "December 2026 Satellite Puzzler",
-      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-      "date": "Tue, 08 Dec 2026 22:08:54 +0000",
-      "description": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "date": "Wed, 09 Dec 2026 20:41:16 +0000",
+      "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=982&h=1024&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast.jpg?w=1024&h=569&fit=clip"
     },
     {
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "date": "Tue, 08 Dec 2026 21:00:31 +0000",
-      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "date": "Wed, 09 Dec 2026 19:47:42 +0000",
+      "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg"
     },
     {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "date": "Tue, 08 Dec 2026 18:04:11 +0000",
-      "description": "NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "date": "Wed, 09 Dec 2026 19:46:11 +0000",
+      "description": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory,",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1024&h=213&fit=clip"
-    },
-    {
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "date": "Tue, 08 Dec 2026 18:00:51 +0000",
-      "description": "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1024&h=576&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn_illus_labeled.jpg?w=1024&h=682&fit=clip"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-08",
-    "title": "Carina Nebula Complex from Roman Space Telescope",
-    "explanation": " Explanation:  How do stars form and die? To help answer this question,  NASA 's new  Nancy Grace Roman Space Telescope  was deployed to image one of the busiest stellar neighborhoods visible from Earth: the  Carina Nebula  Complex. The  featured image  is one of the  first taken  by the new  Roman telescope  and reveals previously unseen details in glowing gas and  dark dust  near young stars. Roman's image  captures  a wide field that includes Carina's  Cosmic Cliffs  of  star formation  on the lower right of the central bubble, imaged in 2022 by the  James Webb Space Telescope . This mostly  infrared  picture has been mapped to different  visible  colors, including the blue-colored  circular arcs  of gas visible on the upper left. Generally,  Roman  will frequently return to its wide fields to allow the exploration of the  variability  of our universe, being projected to reveal evidence of thousands of  extrasolar planets  and  discover  multitudes of  universe -calibrating  supernovas .   Tomorrow:  Gaia planets",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=45680&h=28406&fit=clip",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-    "credit": " NASA ,  STScI ,  Caltech/IPAC ; Processing:  J. DePasquale  (STScI),  A. Pagan  (STScI),  R. Hurt  (Caltech/IPAC),  D. Fadda  (STScI),  M. Rizzo  (NASA-GSFC) ",
-    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
+    "date": "2026-12-10",
+    "title": "Toward the Galactic Center with Roman",
+    "explanation": " Explanation:  There are 300 million stars in the full resolution version of this  image  from the  Galactic Center . It is one of the first seven images from  NASA 's  Roman Space Telescope   released this week . After its launch in  August 30, 2026 , Roman completed its three-month  journey  to L2, an  Earth-Sun Lagrange point . The  first images , obtained during its  commissioning  phase, showcase its remarkable capabilities. For example, Roman will search for  exoplanets  in two main ways. One is studying how detected stellar light is affected by a planet  transiting  in front of the star. Another is using a foreground star  as a lens  to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most  crowded  stellar field in the sky. One of Roman's  programs  is to repeatedly image this field, where it is expected to discover around  100 thousand new worlds .   Tomorrow's image:  what's next?",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=3617&h=4000&fit=clip",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+    "credit": "Image:  NASA ,  STScI ,  Caltech / IPAC ; Image Processing:  Alyssa Pagan  ( STScI ),  Joseph DePasquale  ( STScI ),  Robert Hurt  ( Caltech / IPAC ),  Dario Fadda  ( STScI ),  Maxime Rizzo  ( NASA - GSFC )",
+    "alt": "The region surrounding the center of our galaxy is shown in this image, where bright dots are individual stars and darker gas structures and filaments are also visible.",
     "media_type": "image"
   },
-  "updated": "2026-12-09T14:13:51.387359+00:00"
+  "updated": "2026-12-10T16:20:23.214703+00:00"
 }
