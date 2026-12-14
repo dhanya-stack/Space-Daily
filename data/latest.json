@@ -1,6 +1,38 @@
 {
   "news": [
     {
+      "title": "NASA Data to Discovery Challenge",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "date": "Mon, 14 Dec 2026 14:44:48 +0000",
+      "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "category": "Discovery",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg"
+    },
+    {
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "date": "Mon, 14 Dec 2026 05:05:00 +0000",
+      "description": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurr",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg?w=1024&fit=clip"
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "date": "Mon, 14 Dec 2026 05:01:00 +0000",
+      "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&h=682&fit=clip"
+    },
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "date": "Sun, 13 Dec 2026 16:59:26 +0000",
+      "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004.jpg"
+    },
+    {
       "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
       "date": "Sun, 13 Dec 2026 05:05:00 +0000",
@@ -31,38 +63,6 @@
       "description": "Basic Object Motion. We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways.",
       "category": "NASA update",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg"
-    },
-    {
-      "title": "Motion of Free Falling Object",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "date": "Fri, 11 Dec 2026 17:04:57 +0000",
-      "description": "Motion of Free Falling Object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion.",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg"
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "date": "Fri, 11 Dec 2026 17:04:40 +0000",
-      "description": "Free Fall without Air Resistance An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg"
-    },
-    {
-      "title": "Falling Object with Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "date": "Fri, 11 Dec 2026 17:04:24 +0000",
-      "description": "Falling Object with Air Resistance An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object.",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg"
-    },
-    {
-      "title": "Aircraft Motion – Newton’s first law",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "date": "Fri, 11 Dec 2026 17:03:30 +0000",
-      "description": "Aircraft Motion - Newton's first law Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force.",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-13",
-    "title": "Geminid Meteors over MAGIC Telescopes",
-    "explanation": " Explanation:  What's crashing into Earth's atmosphere? Last December it was  gamma rays  from across the  universe  and asteroid dust from across our  Solar System . The  dust grains  originated from asteroid  3200 Phaethon , which produced last year's remarkably active  Geminid meteor shower . This week, this year's  Geminids  should also be quite active. The  featured composite wide-angle image  collected meteors from thousands of exposures over five mid-December nights last year. The  flashing meteor streak s can be traced back to the shower's sky  radiant  in the  constellation Gemini . Also visible are the central band of our  Milky Way Galaxy  and  iconic nebulas  in the adjacent  constellation  Orion.  Conversely , traveling at the  speed of light , cosmic gamma rays impacting  Earth's atmosphere  generated showers too, but  showers  of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the  LST -1 and  MAGIC telescope s, Earth-based gamma-ray observatories on the  Canary Island of La Palma ,  Spain .   Tomorrow's picture:   wings beyond wings ",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-    "credit": " Marcin Rosadziński ",
-    "alt": "A starry sky filled with meteors is seen above a  foreground that includes three telescopes. The band of the  Milky Way Galaxy curves overhead.",
+    "date": "2026-12-14",
+    "title": "Wings of the Seagull Nebula",
+    "explanation": " Explanation:  This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and  prominent  in many  other   images   of   the   Seagull   Nebula . Dubbed  Sh2-296 , these wings are  thought to be  part of a star-forming collision between a wall of existing gas and an expanding  shockwave  driven by  supernovas  that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full  Moon . They are colored red from the glow of  hydrogen  gas. These wings were likely caused by an older and now fading  shockwave  driven by  supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller:  Thor's Helmet .   Tomorrow's picture:  chasing the Sun",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+    "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "credit": " Yaguang Wan ",
+    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-13T15:29:49.653562+00:00"
+  "updated": "2026-12-14T16:50:38.262929+00:00"
 }
