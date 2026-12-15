@@ -1,68 +1,67 @@
 {
   "news": [
     {
-      "title": "NASA Data to Discovery Challenge",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "date": "Mon, 14 Dec 2026 14:44:48 +0000",
-      "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-      "category": "Discovery",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "date": "Mon, 14 Dec 2026 05:05:00 +0000",
-      "description": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurr",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg?w=1024&fit=clip"
-    },
-    {
-      "title": "Record Heat in California’s Coastal Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "date": "Mon, 14 Dec 2026 05:01:00 +0000",
-      "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "date": "Tue, 15 Dec 2026 18:21:41 +0000",
+      "description": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&h=682&fit=clip"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg"
     },
     {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "date": "Sun, 13 Dec 2026 16:59:26 +0000",
-      "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the",
+      "title": "Great Egret at NASA Kennedy",
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "date": "Tue, 15 Dec 2026 16:32:13 +0000",
+      "description": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004.jpg"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg"
     },
     {
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "date": "Sun, 13 Dec 2026 05:05:00 +0000",
-      "description": "What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year's remarkably active Geminid meteor shower. This week, this year's Geminids should also be quite active. The featured composite wide-a",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "date": "Tue, 15 Dec 2026 14:49:30 +0000",
+      "description": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005693/zirnsteinConstant_11-18-2026b_heliosphere.00001_thumb.jpg?w=1024&h=576&fit=clip"
+    },
+    {
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "date": "Tue, 15 Dec 2026 13:25:33 +0000",
+      "description": "This Hubble image features a dark or absorption nebula called the Northern Coalsack Nebula, an area of star formation in Cygnus (the Swan).",
+      "category": "Discovery"
+    },
+    {
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "date": "Tue, 15 Dec 2026 05:05:00 +0000",
+      "description": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low.jpg?w=1024&fit=clip"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "date": "Tue, 15 Dec 2026 05:01:00 +0000",
+      "description": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&h=682&fit=clip"
+    },
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "date": "Mon, 14 Dec 2026 21:57:22 +0000",
+      "description": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic_Rosadzinski_6000.jpg?w=1024&fit=clip"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg"
     },
     {
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "date": "Sat, 12 Dec 2026 05:05:00 +0000",
-      "description": "Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower. Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked, its perihelion ",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1024&h=694&fit=clip"
-    },
-    {
-      "title": "Historical Wind Tunnel Gallery",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "date": "Fri, 11 Dec 2026 19:22:28 +0000",
-      "description": "Historical Wind Tunnel Gallery As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "date": "Mon, 14 Dec 2026 19:08:48 +0000",
+      "description": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg"
-    },
-    {
-      "title": "Basic Object Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "date": "Fri, 11 Dec 2026 17:05:34 +0000",
-      "description": "Basic Object Motion. We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways.",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg"
     }
   ],
   "gallery": {
@@ -258,14 +257,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-14",
-    "title": "Wings of the Seagull Nebula",
-    "explanation": " Explanation:  This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and  prominent  in many  other   images   of   the   Seagull   Nebula . Dubbed  Sh2-296 , these wings are  thought to be  part of a star-forming collision between a wall of existing gas and an expanding  shockwave  driven by  supernovas  that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full  Moon . They are colored red from the glow of  hydrogen  gas. These wings were likely caused by an older and now fading  shockwave  driven by  supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller:  Thor's Helmet .   Tomorrow's picture:  chasing the Sun",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
-    "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-    "credit": " Yaguang Wan ",
-    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
+    "date": "2026-12-15",
+    "title": "Filaments on the Rotating Sun",
+    "explanation": " Explanation:  Why does the  Sun  look like a fuzzy tennis ball? Today’s  hydrogen-light image  is a 12-day composite from May 2026, inverted in brightness to highlight  cooler, typically dark filaments  of  plasma  in the Sun’s magnetically active  chromosphere . As the Sun  rotates  from left to right, a pattern emerges: the fuzzy, ribbon-like  filaments  near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ,” meaning  different parts rotate at different speeds . The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering  flares  and  eruptions . By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.   Tomorrow's picture:  the Baby Eagle has landed",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+    "credit": " Alessandro Ravagnin  ( Unione Astrofili Italiani )",
+    "alt": "The Sun takes up most of the image. Bright fuzzy ribbons are all over the Sun. They stretch out towards the right side of the Sun. The line of ribbons above and below the Sun's equator makes the Sun look a little like a tennis ball.",
     "media_type": "image"
   },
-  "updated": "2026-12-14T16:50:38.262929+00:00"
+  "updated": "2026-12-15T21:10:42.168962+00:00"
 }
