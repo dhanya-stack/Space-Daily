@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "date": "Wed, 16 Dec 2026 05:05:00 +0000",
+      "description": "From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&h=1024&fit=clip"
+    },
+    {
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "date": "Wed, 16 Dec 2026 05:01:00 +0000",
+      "description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip"
+    },
+    {
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "date": "Wed, 16 Dec 2026 00:30:35 +0000",
+      "description": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg"
+    },
+    {
       "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
       "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
       "date": "Tue, 15 Dec 2026 18:21:41 +0000",
@@ -38,30 +62,6 @@
       "description": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why",
       "category": "NASA update",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low.jpg?w=1024&fit=clip"
-    },
-    {
-      "title": "Many Shades of Lake Magadi",
-      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "date": "Tue, 15 Dec 2026 05:01:00 +0000",
-      "description": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&h=682&fit=clip"
-    },
-    {
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "date": "Mon, 14 Dec 2026 21:57:22 +0000",
-      "description": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
-      "category": "Discovery",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg"
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "date": "Mon, 14 Dec 2026 19:08:48 +0000",
-      "description": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg"
     }
   ],
   "gallery": {
@@ -257,14 +257,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-15",
-    "title": "Filaments on the Rotating Sun",
-    "explanation": " Explanation:  Why does the  Sun  look like a fuzzy tennis ball? Today’s  hydrogen-light image  is a 12-day composite from May 2026, inverted in brightness to highlight  cooler, typically dark filaments  of  plasma  in the Sun’s magnetically active  chromosphere . As the Sun  rotates  from left to right, a pattern emerges: the fuzzy, ribbon-like  filaments  near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ,” meaning  different parts rotate at different speeds . The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering  flares  and  eruptions . By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.   Tomorrow's picture:  the Baby Eagle has landed",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-    "credit": " Alessandro Ravagnin  ( Unione Astrofili Italiani )",
-    "alt": "The Sun takes up most of the image. Bright fuzzy ribbons are all over the Sun. They stretch out towards the right side of the Sun. The line of ribbons above and below the Sun's equator makes the Sun look a little like a tennis ball.",
+    "date": "2026-12-16",
+    "title": "LBN 777: the Baby Eagle Nebula",
+    "explanation": " Explanation:  From Baby Eagle to baby stars!  Today’s image  reveals  LBN 777 , also known as the  Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in  Beverly Lynds ’  Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a  reflection nebula . It is fitting that the Baby Eagle is located in the  Taurus Molecular Cloud , a network of cold clouds of dust and molecular hydrogen that clump together to form  baby stars . The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The  Orion Nebula , for example, was seen by  the Mayans  as  a cosmic fire of creation . The  Coal Sack Nebula  forms the head of the  Celestial Emu  in some Aboriginal cultures.  What creature do you see ?   Tomorrow's picture:  Did you catch the Geminids?",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+    "credit": " Nicola Bugin ",
+    "alt": "Clouds of dust and gas trail across the image. The densest region is shaped like the head of a bird, with a dark spot forming its eye. The background is peppered with stars and other celestial objects.",
     "media_type": "image"
   },
-  "updated": "2026-12-15T21:10:42.168962+00:00"
+  "updated": "2026-12-16T13:09:19.710576+00:00"
 }
