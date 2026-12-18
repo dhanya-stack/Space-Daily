@@ -1,67 +1,67 @@
 {
   "news": [
     {
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "date": "Fri, 18 Dec 2026 06:12:30 +0000",
+      "description": "Written by Alex Jones, Ph.D. student at Imperial College London",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1024&h=869&fit=clip"
+    },
+    {
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "date": "Fri, 18 Dec 2026 05:05:00 +0000",
+      "description": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRBs -- again not unusual. What is quite unusual is",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=1024&h=576&fit=clip"
+    },
+    {
+      "title": "A Gold View of the Blue Planet",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "date": "Fri, 18 Dec 2026 05:01:00 +0000",
+      "description": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&h=480&fit=clip"
+    },
+    {
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "date": "Thu, 17 Dec 2026 23:11:51 +0000",
+      "description": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "date": "Thu, 17 Dec 2026 22:05:52 +0000",
+      "description": "Written by Lucy Lim, Planetary Scientist at NASA's Goddard Space Flight Center",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip"
+    },
+    {
+      "title": "Northern Coalsack Nebula",
+      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "date": "Thu, 17 Dec 2026 17:13:58 +0000",
+      "description": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images",
+      "category": "Discovery",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
+    },
+    {
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "date": "Thu, 17 Dec 2026 16:52:46 +0000",
+      "description": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png"
+    },
+    {
       "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
       "date": "Thu, 17 Dec 2026 05:05:00 +0000",
       "description": "Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the ",
       "category": "Discovery"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "date": "Thu, 17 Dec 2026 05:00:00 +0000",
-      "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&h=682&fit=clip"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "date": "Wed, 16 Dec 2026 23:03:19 +0000",
-      "description": "Written by Margaret Deahn, Ph.D. candidate at Purdue University",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "date": "Wed, 16 Dec 2026 21:08:26 +0000",
-      "description": "Quick Summary:",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=1024&h=557&fit=clip"
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "date": "Wed, 16 Dec 2026 18:53:01 +0000",
-      "description": "Adapted from Fishwater Films' The Spectrum of Life for NASA's Earth Information Center, this short documentary features NASA's BioSCape",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/bioscapes/BIOSCAPE_STILLImage.png?w=1024&h=288&fit=clip"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "date": "Wed, 16 Dec 2026 16:45:01 +0000",
-      "description": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth",
-      "category": "Discovery",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
-    },
-    {
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-      "date": "Wed, 16 Dec 2026 16:00:54 +0000",
-      "description": "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=1024&h=768&fit=clip"
-    },
-    {
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "date": "Wed, 16 Dec 2026 13:16:11 +0000",
-      "description": "Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis,",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg"
     }
   ],
   "gallery": {
@@ -257,14 +257,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-17",
-    "title": "Geminids Between Winter Walnut Trees",
-    "explanation": " Explanation:  Do you  make a wish  when you see a shooting star? You could have made about fifty  wishes  per hour when the  Geminids  meteor shower  peaked  this year on the night of December 13. This composite image was taken in  Torraño ,  Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the  Northern Hemisphere 's  winter . If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of  Gemini, the Twins , or you might look out for one of the  next opportunities . Unusually for  meteor showers , the Geminids are caused by dust grains from an  asteroid , not by a  comet .  Asteroid 3200 Phaethon  was named after the  son of the sun god  in Greek mythology, whose wish it was to  drive the chariot of the sun  for one day, with rather  unfortunate results .    Gallery:    Geminids Meteor Shower of 2026   Tomorrow's picture:  what's next?",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-    "credit": " Eder Galway ",
-    "alt": "Colorful meteors streak the night sky, seemingly coming from the same point, between two bare trees in winter.",
+    "date": "2026-12-18",
+    "title": "Candidate GRB Lens Pair",
+    "explanation": " Explanation:   Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including  NASA 's  Fermi  detected a  gamma-ray burst  (GRB) -- which is not unusual because  thousands of GRBs  have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four  GRB s -- again not unusual.  What is quite unusual is that two of these GRBs came from nearly the  same location  on the sky and had nearly the same pattern of brightness fluctuations.  An  exciting claim  first made by  citizen  scientist   Cameron Buccellato  -- who found the pair  using AI  -- is that GRB 251115A and GRB 251214B are really images of the same GRB being  gravitationally lensed .  If so, this would be the first clear case for the  gravitational lensing of GRBs , although independent checking is ongoing.   Gravitational lensing of GRBs  could, in principle,  enable science  that includes calibrations of the  expansion rate  and  composition  of our universe.   Tomorrow's picture:  open space",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+    "credit": " NASA ,  Fermi Mission ,  Swift Mission ;  h/t :  D. Palmer ",
+    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-17T08:01:36.029641+00:00"
+  "updated": "2026-12-18T07:43:31.435033+00:00"
 }
