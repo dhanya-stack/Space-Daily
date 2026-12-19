@@ -1,67 +1,68 @@
 {
   "news": [
     {
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "date": "Fri, 18 Dec 2026 06:12:30 +0000",
-      "description": "Written by Alex Jones, Ph.D. student at Imperial College London",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1024&h=869&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "date": "Fri, 18 Dec 2026 05:05:00 +0000",
-      "description": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRBs -- again not unusual. What is quite unusual is",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=1024&h=576&fit=clip"
-    },
-    {
-      "title": "A Gold View of the Blue Planet",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "date": "Fri, 18 Dec 2026 05:01:00 +0000",
-      "description": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "date": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "description": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole p",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&h=480&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip"
     },
     {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "date": "Thu, 17 Dec 2026 23:11:51 +0000",
-      "description": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "date": "Sat, 19 Dec 2026 03:21:02 +0000",
+      "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
     },
     {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "date": "Thu, 17 Dec 2026 22:05:52 +0000",
-      "description": "Written by Lucy Lim, Planetary Scientist at NASA's Goddard Space Flight Center",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip"
-    },
-    {
-      "title": "Northern Coalsack Nebula",
-      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "date": "Thu, 17 Dec 2026 17:13:58 +0000",
-      "description": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images",
-      "category": "Discovery",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "date": "Thu, 17 Dec 2026 16:52:46 +0000",
-      "description": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "date": "Fri, 18 Dec 2026 23:22:21 +0000",
+      "description": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusi",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png"
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg"
     },
     {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "date": "Thu, 17 Dec 2026 05:05:00 +0000",
-      "description": "Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the ",
-      "category": "Discovery"
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "date": "Fri, 18 Dec 2026 20:21:49 +0000",
+      "description": "Cryogenic propellants present numerous challenges. They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg"
+    },
+    {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "date": "Fri, 18 Dec 2026 19:22:10 +0000",
+      "description": "For the first time NASA sent individual particles of light between an aircraft and a ground station to help create a future of secure, quantum communications.",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg"
+    },
+    {
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "date": "Fri, 18 Dec 2026 17:10:13 +0000",
+      "description": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "date": "Fri, 18 Dec 2026 16:56:28 +0000",
+      "description": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/eic--esto/ESTO_Still2.png?w=1024&h=288&fit=clip"
     }
   ],
   "gallery": {
@@ -257,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-18",
-    "title": "Candidate GRB Lens Pair",
-    "explanation": " Explanation:   Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including  NASA 's  Fermi  detected a  gamma-ray burst  (GRB) -- which is not unusual because  thousands of GRBs  have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four  GRB s -- again not unusual.  What is quite unusual is that two of these GRBs came from nearly the  same location  on the sky and had nearly the same pattern of brightness fluctuations.  An  exciting claim  first made by  citizen  scientist   Cameron Buccellato  -- who found the pair  using AI  -- is that GRB 251115A and GRB 251214B are really images of the same GRB being  gravitationally lensed .  If so, this would be the first clear case for the  gravitational lensing of GRBs , although independent checking is ongoing.   Gravitational lensing of GRBs  could, in principle,  enable science  that includes calibrations of the  expansion rate  and  composition  of our universe.   Tomorrow's picture:  open space",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-    "credit": " NASA ,  Fermi Mission ,  Swift Mission ;  h/t :  D. Palmer ",
-    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
+    "date": "2026-12-19",
+    "title": "Pinhole Panorama Solargraph",
+    "explanation": " Explanation:   The annual drift  of the Sun's  daily arc  through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole  projecting an image  on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice.  The track closest to the horizon is  at the solstice  that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will  fall on December 21.    Tomorrow's picture:  a year of sunsets",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+    "credit": " Anna Milovanova ",
+    "alt": "Fisheye projection of allsky solargraph.",
     "media_type": "image"
   },
-  "updated": "2026-12-18T07:43:31.435033+00:00"
+  "updated": "2026-12-19T07:26:05.763074+00:00"
 }
