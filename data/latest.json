@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "date": "Sun, 20 Dec 2026 05:05:00 +0000",
+      "description": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Althou",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
+    },
+    {
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
       "date": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -55,14 +63,6 @@
       "description": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for",
       "category": "Discovery",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip"
-    },
-    {
-      "title": "EIC: Earth Science Technology Office",
-      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/eic--esto/ESTO_Still2.png?w=1024&h=288&fit=clip"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-19",
-    "title": "Pinhole Panorama Solargraph",
-    "explanation": " Explanation:   The annual drift  of the Sun's  daily arc  through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole  projecting an image  on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice.  The track closest to the horizon is  at the solstice  that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will  fall on December 21.    Tomorrow's picture:  a year of sunsets",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-    "credit": " Anna Milovanova ",
-    "alt": "Fisheye projection of allsky solargraph.",
+    "date": "2026-12-20",
+    "title": "Solstice: A Year of California Sunsets",
+    "explanation": " Explanation:  Does the Sun always set in the same direction? No. As the months change, the  direction toward  the setting Sun changes, too. The  featured image  shows the direction of sunset every month from December 2024 to December 2025 as seen from  Santa Monica ,  California ,  USA . The camera is always facing west, with north toward the right and south toward the left. Although the  Sun always sets in the west  in general, it sets furthest to the south of west on the  December solstice , and furthest north of west on the  June solstice . Tomorrow is the  December solstice , the day of least sunlight in the  Northern Hemisphere  and of most sunlight in the  Southern Hemisphere .  Solar heating  and stored energy in the Earth's surface and atmosphere are  near their lowest  during winter, making the winter months usually the coldest of the year. On the brighter side, in the north,  daylight hours will now increase  every day until June.   Tomorrow's picture:  galaxy barred",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "credit": " Aaron Wilhelm ",
+    "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-19T07:26:05.763074+00:00"
+  "updated": "2026-12-20T07:34:35.959386+00:00"
 }
