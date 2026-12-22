@@ -1,68 +1,68 @@
 {
   "news": [
     {
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "date": "Mon, 21 Dec 2026 05:05:00 +0000",
-      "description": "Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly. However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies. The ",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "date": "Tue, 22 Dec 2026 05:05:00 +0000",
+      "description": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) Proper motion is a star’s movement across the sky due to its true path through the Milky",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
     },
     {
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "date": "Sun, 20 Dec 2026 05:05:00 +0000",
-      "description": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Althou",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "date": "Mon, 21 Dec 2026 23:43:48 +0000",
+      "description": "We began the week with a drive, after which we unstowed Curiosity’s arm to perform DRT, MAHLI imaging, and APXS chemical analysis on \"Salmon Arm\" and \"Mad Dog",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
     },
     {
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "date": "Sat, 19 Dec 2026 05:05:00 +0000",
-      "description": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole p",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "date": "Mon, 21 Dec 2026 22:06:50 +0000",
+      "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg"
+    },
+    {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "date": "Mon, 21 Dec 2026 21:27:20 +0000",
+      "description": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg"
+    },
+    {
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "date": "Mon, 21 Dec 2026 21:05:16 +0000",
+      "description": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg"
+    },
+    {
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "date": "Mon, 21 Dec 2026 20:28:21 +0000",
+      "description": "Lunar Reconnaissance Orbiter engineers say spacecraft has enough fuel left in the tank to continue exploring the Moon until about 2040.",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg?w=1024&h=576&fit=clip"
+    },
+    {
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "date": "Mon, 21 Dec 2026 20:25:40 +0000",
+      "description": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of ",
       "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/creative/calendars/2026/nasa-2026-gallery-thumbnail-english.jpg?w=1024&h=768&fit=clip"
     },
     {
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "date": "Sat, 19 Dec 2026 03:21:02 +0000",
-      "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "date": "Mon, 21 Dec 2026 19:56:24 +0000",
+      "description": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
-    },
-    {
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "date": "Fri, 18 Dec 2026 23:22:21 +0000",
-      "description": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusi",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg"
-    },
-    {
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "date": "Fri, 18 Dec 2026 20:21:49 +0000",
-      "description": "Cryogenic propellants present numerous challenges. They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg"
-    },
-    {
-      "title": "NASA Takes Quantum Communications to Skies",
-      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "date": "Fri, 18 Dec 2026 19:22:10 +0000",
-      "description": "For the first time NASA sent individual particles of light between an aircraft and a ground station to help create a future of secure, quantum communications.",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg"
-    },
-    {
-      "title": "Space Station Festivities",
-      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "date": "Fri, 18 Dec 2026 17:10:13 +0000",
-      "description": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
     }
   ],
   "gallery": {
@@ -267,5 +267,5 @@
     "alt": "A colorful spiral galaxy with a central bar stands out in the middle of a dark field of stars.",
     "media_type": "image"
   },
-  "updated": "2026-12-21T08:22:19.254474+00:00"
+  "updated": "2026-12-22T08:26:58.154386+00:00"
 }
