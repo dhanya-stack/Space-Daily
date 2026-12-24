@@ -1,6 +1,46 @@
 {
   "news": [
     {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "date": "Thu, 24 Dec 2026 05:05:00 +0000",
+      "description": "Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn. The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=690&h=1024&fit=clip"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "date": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "description": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip"
+    },
+    {
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "date": "Wed, 23 Dec 2026 17:00:09 +0000",
+      "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the",
+      "category": "Discovery",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg"
+    },
+    {
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "date": "Wed, 23 Dec 2026 16:02:41 +0000",
+      "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg"
+    },
+    {
+      "title": "Christmas in Low Earth Orbit",
+      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "date": "Wed, 23 Dec 2026 15:53:02 +0000",
+      "description": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\"",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
+    },
+    {
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
       "date": "Wed, 23 Dec 2026 05:05:00 +0000",
@@ -23,46 +63,6 @@
       "description": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops,",
       "category": "NASA update",
       "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg"
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "date": "Tue, 22 Dec 2026 20:29:55 +0000",
-      "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the",
-      "category": "NASA update",
-      "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg"
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "date": "Tue, 22 Dec 2026 15:57:10 +0000",
-      "description": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a",
-      "category": "Discovery",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "date": "Tue, 22 Dec 2026 05:05:00 +0000",
-      "description": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "date": "Mon, 21 Dec 2026 23:43:48 +0000",
-      "description": "We began the week with a drive, after which we unstowed Curiosity’s arm to perform DRT, MAHLI imaging, and APXS chemical analysis on \"Salmon Arm\" and \"Mad Dog",
-      "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
-    },
-    {
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "date": "Mon, 21 Dec 2026 22:06:50 +0000",
-      "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-23",
-    "title": "The Missing Corpse in SNR G156.2+5.7",
-    "explanation": " Explanation:  What is at the center of this supernova remnant? Typically, a nearby  supernova remnant  (SNR) is discovered with  radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s  visible-light  image of SNR G156.2+5.7 required almost 400 hours of exposure.  Glowing hydrogen  creates the red asymmetric bubble, while wisps of  ionized  oxygen are seen in blue. This SNR’s  unusually faint radio signature  suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was  discovered  by  ROSAT  in  X-rays . Massive stars have powerful  winds  that carve out  bubbles  in interstellar material, like the proposed cavity. Such a star would have exploded in a  core-collapse supernova , leaving behind a  neutron star  or  black hole . Neither has been found. Was the central object  expelled ? Does this mean SNR G156.2+5.7 comes from a  different type of supernova ? Or is there a missing, faint corpse lurking in its center?   Tomorrow's picture:  lit up like a tree",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-    "credit": " Beman Astrophotography ",
-    "alt": "Clumps of interstellar gas and dust occupy most of the image. The supernova remnant is centered and behind some clumps of dust and gas, looking like an asymmetric bubble.",
+    "date": "2026-12-24",
+    "title": "A Christmas Tree Star Cluster in X-Rays",
+    "explanation": " Explanation:  Many lights on the Christmas Tree Star Cluster shine in  X-rays . The  featured image  shows in  false color  - green, in this case -  interstellar gas and dust of the star forming region  NGC 2264 , in the constellation of  Monoceros , the  Unicorn .  The colorful ornaments on the tree are  young stars  with ages from about one to five million years that were observed with  NASA 's  Chandra X-ray Observatory . (For a comparison, our Sun is about  4.5 billion years old .) The more massive and hotter a  star  is, the faster it evolves. Among the young stars in  NGC 2264 , there are  B-type stars  hotter than  10 thousand kelvins . Some of them  change their brightness  periodically over a few days in a pattern that can provide  information  about their internal composition or  accretion from a companion star . These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights.   Tomorrow's image:  a snow angel",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+    "credit": "X-ray:  NASA / CXC / SAO ; Optical:  B. Meincke ; Image Processing:  NASA / CXC / SAO / L. Frattare ",
+    "alt": "A green nebula in the shape of a Christmas tree with colorful dots is shown in front of a dark background of stars.",
     "media_type": "image"
   },
-  "updated": "2026-12-23T08:17:42.327010+00:00"
+  "updated": "2026-12-24T08:16:33.021008+00:00"
 }
