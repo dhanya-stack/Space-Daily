@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "date": "Sun, 27 Dec 2026 05:05:00 +0000",
+      "description": "Meteors have been flowing out from the constellation Gemini. This was expected, as mid-December is the time of the yearly Geminid Meteor Shower. Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province, China. The constellation of Orion is visib",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip"
+    },
+    {
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "date": "Sat, 26 Dec 2026 05:05:00 +0000",
@@ -55,14 +63,6 @@
       "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the",
       "category": "NASA update",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg"
-    },
-    {
-      "title": "Christmas in Low Earth Orbit",
-      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "date": "Wed, 23 Dec 2026 15:53:02 +0000",
-      "description": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\"",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-26",
-    "title": "Starry Night by Jean-François Millet",
-    "explanation": " Explanation:   An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of  French artist Jean-François Millet .  It features a dramatic and  astronomical dark night sky  with  shooting stars , also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.  Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside.   The path leads  toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His  Starry Night    was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century  light pollution  from Paris, the original  City of Light .  Millet wrote to his brother, \"If only you knew how beautiful the night is ... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed.\" Later, Dutch artist Vincent van Gogh, an admirer of Millet's work,  painted  two moving  starry nights .   Tomorrow's picture:  meteor rain",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-    "credit": "Digital reproduction:   Yale University Art Gallery  - Text Acknowledgement:  Letty Bonnell",
-    "alt": "Oil painting of a starry night sky in rural France.",
+    "date": "2026-12-27",
+    "title": "Geminid Meteors over the Mangyu Waterfall",
+    "explanation": " Explanation:  Meteors have been flowing out from the  constellation Gemini . This was expected, as mid-December is the time of the yearly  Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in  successively added  exposures taken over the night of December 14 and 15 before the Mangyu  Waterfall  in  Yunnan Province ,  China . The  constellation of Orion  is visible on the lower left, while the  faint band  of our  Milky Way galaxy  runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the  radiant  toward the bright stars  Pollux and Castor  near the center of the top of the image center. The  Geminid meteors  started as sand sized bits expelled from asteroid  3200   Phaethon  during its elliptical orbit through the inner  Solar System .   APOD Submissions Gallery:   Geminids 2026   Jigsaw Challenge:   Astronomy Puzzle of the Day   Tomorrow's picture:   a galaxy forms ",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+    "credit": " Luo Hongyang ",
+    "alt": "See Explanation. Moving the cursor over the image will bring up an annotated version. Clicking on the image will bring up the highest resolution version available.",
     "media_type": "image"
   },
-  "updated": "2026-12-26T08:08:05.997117+00:00"
+  "updated": "2026-12-27T08:09:36.192537+00:00"
 }
