@@ -1,68 +1,68 @@
 {
   "news": [
     {
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "date": "Wed, 30 Dec 2026 05:05:00 +0000",
-      "description": "How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids. For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s at",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=1024&h=702&fit=clip"
-    },
-    {
-      "title": "Counting Down to 2027: Two",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-      "date": "Wed, 30 Dec 2026 05:00:00 +0000",
-      "description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "date": "Fri, 01 Jan 2027 05:05:00 +0000",
+      "description": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds. This image was taken ",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=1024&h=640&fit=clip"
     },
     {
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "date": "Tue, 29 Dec 2026 21:05:59 +0000",
-      "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+      "title": "2027 and Still Counting",
+      "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "date": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "description": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1024&h=682&fit=clip"
     },
     {
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "date": "Tue, 29 Dec 2026 15:23:02 +0000",
-      "description": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star",
-      "category": "Discovery",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "date": "Tue, 29 Dec 2026 05:05:00 +0000",
-      "description": "“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in inf",
-      "category": "Discovery",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1024&h=740&fit=clip"
-    },
-    {
-      "title": "Counting Down to 2027: Three",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "date": "Tue, 29 Dec 2026 05:00:00 +0000",
-      "description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa/",
+      "date": "Fri, 01 Jan 2027 03:02:03 +0000",
+      "description": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
     },
     {
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "date": "Mon, 28 Dec 2026 20:58:44 +0000",
-      "description": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible,",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "date": "Thu, 31 Dec 2026 17:00:05 +0000",
+      "description": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! That's What's Up for January.",
       "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg"
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Supermoon_C%C3%A1ceres-Spain_BEATRIZ%20SM%20via%20Adobe%20Stock_2000463062.jpeg?w=1024&h=767&fit=clip"
     },
     {
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "date": "Mon, 28 Dec 2026 15:25:51 +0000",
-      "description": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "date": "Thu, 31 Dec 2026 15:38:20 +0000",
+      "description": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle",
       "category": "NASA update",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Utility%20evaluation.jpg?w=1024&fit=clip"
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg"
+    },
+    {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "date": "Thu, 31 Dec 2026 05:05:00 +0000",
+      "description": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more. In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each on",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=819&h=1024&fit=clip"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "date": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "description": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "category": "NASA update",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907_th.jpg?w=720&h=480&fit=clip"
+    },
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "date": "Wed, 30 Dec 2026 20:20:27 +0000",
+      "description": "Janelle L. Coutts",
+      "category": "NASA update",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2026-12-31",
-    "title": "A Year of Launches",
-    "explanation": " Explanation:  Tonight there will be celebrations and  fireworks  shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or  more . In contrast, today's  featured image  presents a much slower display. How so? The fiery tracks in the sky shown here were caused by  rocket  launches on different days of the year, each one observed for about five minutes from a rooftop in  Orlando ,  Florida ,  USA . There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the  photographer  had to create a  clever setup  that protected the equipment from the  weather  and automatically checked the launch schedule. The foreground view shows  Lake Eola , looking toward the  Space Coast  launch pads, a little over 80 km away. Many of these launches carried communications  satellites  into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a  happy New Year !   Tomorrow's picture:  the southern sky",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-    "credit": " Steven Madow ",
-    "alt": "A city landscape at night shows many rocket launch tracks starting from two points near the horizon and reflecting on a lake in the foreground.",
+    "date": "2027-01-01",
+    "title": "An Atlas of the Southern Summer Sky",
+    "explanation": " Explanation:  If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the  Milky Way  arches across the sky, mapping many of the  Southern Hemisphere ’s most iconic summer deep-sky objects, from the  Eridanus Loop  and  Barnard’s Loop  to the immense  Gum Nebula , the  Carina Nebula , and both  Magellanic Clouds . This image was taken over the rocky coastline of  Te Arai , in  New Zealand , during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the  brightest star  in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6  light-years  away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many \"countries\" in this \"atlas\" may be too far to  visit , but luckily they are not too far to observe, gracing the night sky with beauty.    Tomorrow's picture:  galaxies in space",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "credit": " Zihang Zhou ",
+    "alt": "TBD",
     "media_type": "image"
   },
-  "updated": "2026-12-31T08:56:30.517008+00:00"
+  "updated": "2027-01-01T09:16:43.139067+00:00"
 }
