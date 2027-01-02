@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "date": "Sat, 02 Jan 2027 05:05:00 +0000",
+      "description": "The luminous band of starlight along the plane of our Milky Way galaxy extends beyond the limb of planet Earth in this space age snapshot captured by astronaut Don Pettit. His camera, with low light and long exposure settings, was pointed out the window of a Dragon crew spacecraft docked with the International Space Station on 2025, January 29. The orbital o",
+      "category": "Discovery",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=1024&h=682&fit=clip"
+    },
+    {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
       "date": "Fri, 01 Jan 2027 05:05:00 +0000",
@@ -55,14 +63,6 @@
       "description": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
       "category": "NASA update",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907_th.jpg?w=720&h=480&fit=clip"
-    },
-    {
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "date": "Wed, 30 Dec 2026 20:20:27 +0000",
-      "description": "Janelle L. Coutts",
-      "category": "NASA update",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg"
     }
   ],
   "gallery": {
@@ -258,14 +258,14 @@
     ]
   },
   "apod": {
-    "date": "2027-01-01",
-    "title": "An Atlas of the Southern Summer Sky",
-    "explanation": " Explanation:  If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the  Milky Way  arches across the sky, mapping many of the  Southern Hemisphere ’s most iconic summer deep-sky objects, from the  Eridanus Loop  and  Barnard’s Loop  to the immense  Gum Nebula , the  Carina Nebula , and both  Magellanic Clouds . This image was taken over the rocky coastline of  Te Arai , in  New Zealand , during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the  brightest star  in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6  light-years  away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many \"countries\" in this \"atlas\" may be too far to  visit , but luckily they are not too far to observe, gracing the night sky with beauty.    Tomorrow's picture:  galaxies in space",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg",
-    "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-    "credit": " Zihang Zhou ",
-    "alt": "TBD",
+    "date": "2027-01-02",
+    "title": "Galaxies in Space",
+    "explanation": " Explanation:  The luminous band of starlight along the plane of our Milky Way  galaxy extends beyond  the limb of planet Earth in this  space age snapshot  captured by astronaut Don Pettit.  His camera , with low light and long exposure settings, was pointed  out the window  of a Dragon crew spacecraft docked with the International Space Station on 2025, January 29. The orbital outpost was at an altitude of about 400 kilometers above the Pacific Ocean at the time. Motion blurs the Earth below, while the gorgeous view from low Earth orbit includes the Milky Way's prominent satellite galaxies, known as the Large and Small Magellanic Clouds, toward the upper left in the frame. Fans of  southern skies  can also spot the Southern Cross. The  four brightest stars  of the famous southern constellation Crux are near picture center, just beyond the edge of the bright horizon and shining through Earth's orange tinted atmospheric glow.   Tomorrow's picture:   snowy night ",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg",
+    "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "credit": "  License :   NASA ,  ISS Expedition 72 , Don Petit",
+    "alt": "Photo of the Milky Way made from low Earth orbit.",
     "media_type": "image"
   },
-  "updated": "2027-01-01T09:16:43.139067+00:00"
+  "updated": "2027-01-02T08:46:22.739779+00:00"
 }
